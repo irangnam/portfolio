@@ -139,7 +139,7 @@
       v.ontimeupdate = () => (fill.style.width = (v.currentTime / (v.duration || 1)) * 100 + "%");
       bar.onclick = e => { const r = bar.getBoundingClientRect(); v.currentTime = ((e.clientX - r.left) / r.width) * (v.duration || 0); };
       snd.onclick = () => { v.muted = !v.muted; snd.textContent = v.muted ? "Sound off" : "Sound on"; };
-      f.append(v, play, bar); if (cls !== "reel") f.append(snd); return f;
+      f.append(v, play, bar, snd); return f;
     };
     (p.videos || (p.video ? [p.video] : [])).forEach((src, k) => gal.append(player(src, p.compact && k ? "half" : "wide", !k && p.cover ? p.cover : "")));
     (p.reels || []).forEach(src => $("#reels").append(player(src, "reel", src.replace(/\.mp4$/i, ".jpg"))));
