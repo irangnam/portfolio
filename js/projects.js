@@ -1,140 +1,6 @@
 /* 이 파일은 편집 페이지(admin.html)가 저장합니다. 직접 고쳐도 되지만, 편집 페이지를 쓰는 편이 안전합니다. */
 window.PROJECTS = [
   {
-    "slug": "seia",
-    "title": "버추얼 아바타 SEIA",
-    "sub": "Original VTuber Avatar",
-    "date": "2026.11",
-    "cats": [
-      "Character",
-      "3D · XR"
-    ],
-    "role": "Character design · Story · Art direction · Texture painting",
-    "tools": "Higgsfield · Midjourney (컨셉 아트 생성) · Tripo · Blender · Unity · UniVRM · three.js · MediaPipe · Claude (AI agent)",
-    "cover": "assets/seia/cover2.jpg",
-    "desc": "기사단 시험장을 잘못 찾아와 아이돌이 된  ‘세이아’. 캐릭터의 설정과 성격을 기획하고, 실제로 움직이는 3D 아바타로 만들었습니다. 아래에서 춤을 추게 하거나 윙크를 시켜 보고, 웹캠을 켜면 직접 세이아가 되어 볼 수 있습니다. 모델 정리와 리깅, 웹 구현은 AI 에이전트(Claude)와 함께 이틀 동안 진행했습니다. 춤 모션은 직접 만든 것이 아니라, 아이리제 ‘HEART CRUSH’ 댄스 모션(FBX)을 세이아의 뼈대에 리타게팅한 것입니다.",
-    "images": [
-      "assets/seia/seia_full.png",
-      "assets/seia/seia_back.png",
-      "assets/seia/seia_tpose.png"
-    ],
-    "process": [
-      {
-        "t": "Concept",
-        "d": "핑크 헤어에 여우 귀, 땋은 머리, 별 머리핀. 판타지 아머 느낌의 아이돌 의상으로 캐릭터 방향을 잡았습니다. 3D로 옮길 것을 처음부터 염두에 두고 디자인을 골랐습니다. 천처럼 흩날리는 요소를 줄여 리깅 부담을 낮추고, 대신 귀와 머리카락을 돋보이게 해 모션에 생동감을 줄 수 있게 했습니다. 상의가 몸에 붙는 디자인이라 메시 충돌이 적고 연산량도 줄어듭니다.",
-        "imgs": [],
-        "prompt": "character turnaround sheet, the same idol champion shown in front view, side view and back view, full body, T-pose with arms straight out horizontally, fingers spread apart, legs slightly apart, neutral expression, empty hands, stylized fantasy MOBA game character, hand-painted textures, fabric tail hanging straight down, twin braids hanging behind shoulders, flat even lighting, plain white background, orthographic view, consistent proportions across views.",
-        "img": "assets/seia/wf_concept_turnaround.jpg"
-      },
-      {
-        "t": "AI base mesh",
-        "d": "Tripo로 얼굴, 헤어, 몸, 건틀릿 파츠를 따로 생성했습니다. 초기 생성 모델은 면이 깨져 있고 좌우가 어긋나 있어 그대로는 쓸 수 없기 때문에 파츠별 생성이 필수적입니다.",
-        "imgs": [
-          "assets/seia/wf_gauntlet_a.jpg",
-          "assets/seia/wf_gauntlet_b.jpg",
-          "assets/projects/seia/hf_20261113_201654_d5fa7380-3c13-43c9-b6.png"
-        ]
-      },
-      {
-        "t": "Cleanup in Blender",
-        "d": "파츠를 하나로 조립하고 목 이음새, 손목 연결부, 등 코르셋의 떠 있던 끈 조각, 어깨 비대칭, 머리끝과 치마의 겹침을 정리했습니다.",
-        "img": "assets/seia/process_corset.png",
-        "imgs": []
-      },
-      {
-        "t": "Rig & weights",
-        "d": "휴머노이드 본에 더해 땋은 머리, 옆머리, 귀, 치마에 흔들림용 본을 추가했습니다. 팔꿈치는 분할선을 늘리고 가중치 폭을 좁혀 ‘휘는’ 대신 ‘접히게’ 고쳤고, 손가락 15개 관절을 양손 모두 리깅했습니다.",
-        "img": "assets/seia/process_elbow.png",
-        "imgs": []
-      },
-      {
-        "t": "Expressions",
-        "d": "눈 깜빡임, 눈웃음, 눈썹, 모음 입모양, 귀 감정 모션까지 17개 셰이프 키를 만들고 기쁨, 화남, 슬픔, 놀람 표정으로 묶었습니다.",
-        "img": "assets/projects/seia/2026-11-16-1-29-47.png"
-      },
-      {
-        "t": "Texture painting",
-        "d": "AI 텍스처의 얼룩과 번짐을 정리하고, 등 코르셋 끈을 새로 그리고, 건틀릿 색을 의상 팔레트에 맞춘 뒤 Blender에서 직접 페인팅으로 마무리했습니다.",
-        "img": "assets/seia/process_hand.png"
-      },
-      {
-        "t": "Toon shading & VRM",
-        "d": "Unity에서 MToon 셰이더로 밝고 부드러운 툰 룩을 잡고, 스프링 본과 콜라이더를 세팅해 VRM 1.0으로 내보냈습니다.",
-        "img": "assets/projects/seia/2026-11-16-1-39-01.png"
-      },
-      {
-        "t": "Tracking test",
-        "d": "웹캠 모션 캡처 앱에서 실제로 움직여 보며 입 크기, 눈 깜빡임 버그, 손 크기, 팔 접힘을 반복해서 고쳤습니다."
-      },
-      {
-        "t": "Motion",
-        "d": "춤 모션은 직접 제작하지 않았습니다. 아이리제의 HEART CRUSH 댄스 모션(FBX)을 가져와 세이아의 뼈대에 맞게 리타게팅하는 작업만 했습니다. 이외의 모션(숨쉬기, 눈 깜빡임, 귀 털기, 팔 흔들림, 윙크)은 코드로 직접 만들었습니다."
-      },
-      {
-        "t": "On the web",
-        "d": "모델을 63MB에서 13MB로 줄이고, three-vrm과 MediaPipe로 브라우저 안에서 표정·고개·팔을 따라 하게 만들었습니다. 설치 없이 이 사이트에서 바로 체험할 수 있습니다."
-      }
-    ],
-    "banner": "assets/seia/banner2.jpg",
-    "live": "seia.html",
-    "tallImages": true,
-    "featured": true,
-    "liveBg": "assets/seia/live_bg.jpg",
-    "demoVideo": "assets/seia/webcam-demo.mp4",
-    "liveText": "웹캠을 켜면 세이아가 당신의 표정과 손을 따라 합니다.",
-    "storyWorld": "커튼콜 왕국",
-    "storyQuote": "“출정 준비 완료! …앗, 여긴 왜 조명이 있나요?”",
-    "storyText": "커튼콜 왕국에서는 밤하늘의 별이 관객입니다. 별들은 무대가 즐거우면 박수를 치며 더 밝게 빛나고, 그 빛으로 마을에 불이 켜지고 꽃이 핍니다. 그래서 이 나라의 영웅은 무대에 올라 별을 즐겁게 하는 아이돌입니다.\n세이아는 시골 여우 마을에서 온 신인 아이돌입니다. 마을을 지키는 기사단이었던 엄마를 동경해 입단 시험을 보러 왔다가 줄을 잘못 서서 아이돌 오디션장에 들어갔고, 무술 시범으로  선보인 발차기가 별들에게 독특한 안무로 통해 합격했습니다. 본인은 아직도 기사단에 들어온 줄 압니다. 공연은 ‘출정’, 리허설은 ‘훈련’, 팬은 ‘아군’, 앵콜은 ‘증원 요청’이라고 부르는 과격한 말투를 가졌습니다.",
-    "storyTraits": "여우 귀 | 객석의 가장 작은 박수 소리까지 듣습니다. 기분이 귀에 다 드러나서 거짓말을 못 합니다.\n별 머리핀 | 첫 무대를 본 별 하나가 신나서 떨어졌다가 돌아가지 않고 머리에 붙어 삽니다. 세이아의 1호 팬입니다.\n땋은 머리 | 엄마와의 추억을 생각하며 매일 아침 직접 땋지만, 엄마가 땋아준 머리처럼 단정하지 못합니다.\n갑옷 의상 | 기사단인 줄 알고 단단한 갑옷을 주문해버렸습니다. 보다 못한 의상팀이 리본과 프릴을 달면 방어력이 올라간다고 설득해서 지금의 리폼된 의상을 더 좋아합니다.\n건틀릿 | 하이파이브 전용입니다. 자신의 힘 때문에 팬의 손이 아플까 봐 낀다지만 진짜인지는 알 수 없습니다.\n윙크 | 활 선생님에게 한쪽 눈을 감으면 조준이 잘된다고 배워서, 이것을 필살기로 알고 있습니다.",
-    "planLabel": "현재 기획안",
-    "planNotes": "타깃 | 버추얼 아이돌을 깊이 즐기는 20~30대 여성 팬\n핵심 매력 | 바보 같은데 귀엽고, 그런데 강합니다. 엉뚱한 착각을 끝까지 진지하게 밀고 나가는 모습과, 엄마와의 애착 관계에서 오는 공감대를 중심에 둡니다.\n컬러 | 핑크, 와인, 골드 세 가지를 중심으로 씁니다.\n3D팀 전달 기준 | 손은 작게, 팔꿈치는 휘지 않고 접히게, 장갑은 팔 위로 오게, 건틀릿은 의상 팔레트에 맞춘 채도로, 얼굴은 그림자가 지지 않는 플랫 툰 셰이딩으로. 실제 제작 중에 3D 결과물을 보며 수정을 요청한 항목들입니다.\n데뷔 방송 | 오디션 현장을 다시 재현합니다. 세이아는 여전히 기사단 시험인 줄 알고, 자신의 장비와 무기를 하나씩 자랑합니다.\n주 콘텐츠 1 . 오늘의 훈련 | 게임 방송입니다. 세이아는 게임을 실전 훈련으로 믿고 임하며, 지면 '전술적 후퇴'라고 우깁니다. 방송 끝에 그날의 훈련 성과를 스스로 보고합니다.\n주 콘텐츠 2 . 엄마에게 보내는 전황 보고 | 방송을 마치며 그날 있었던 일을 엄마에게 보내는 편지로 읽습니다. 착각투성이 보고가 웃음을 만들고, 엄마 이야기가 공감대를 만듭니다.\n주 콘텐츠 3 . 아군 모집 | 시청자를 ‘아군’으로 임명해 함께 싸우는 참여형 코너입니다. 세이아가 채팅에 온 팬에게 계급과 임무를 붙여 주고, 모인 아군과 마인크래프트 같은 게임에서 팀 전투에 나섭니다. 팬 수십 명이 크리에이터와 한 팀이 되어 다른 팬덤과 겨루는 요즘의 대규모 참여 콘텐츠를 세이아의 ‘출정’으로 가져옵니다.\n하지 않는 것 | 뒤로 미루지 않습니다. 남을 욕하지 않습니다. “할 수 없다”고 말하지 않습니다.\n목소리와 연기 | 까랑까랑하고 당찬 톤. 틀린 말도 큰 소리로 자신 있게 하는 캐릭터라, 기죽지 않는 목소리가 어울립니다.",
-    "coverPos": "78% 50%"
-  },
-  {
-    "slug": "windmills",
-    "title": "WINDMILLS SNS",
-    "sub": "Contents Design",
-    "date": "2026.03",
-    "cats": [
-      "Brand · Graphic"
-    ],
-    "role": "Art direction · 선수 포즈 디렉팅 · Graphic",
-    "cover": "assets/projects/windmills/1-4.png",
-    "desc": "2026 야구동아리 WINDMILLS의 SNS 콘텐츠 리뉴얼입니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다.",
-    "client": "국민대학교 WINDMILLS",
-    "images": [
-      "assets/projects/windmills/1-2.png",
-      "assets/projects/windmills/3-_1.png",
-      "assets/projects/windmills/1-3.png",
-      "assets/projects/windmills/01.jpg",
-      "assets/projects/windmills/02.jpg",
-      "assets/projects/windmills/Kusf-3.png",
-      "assets/projects/windmills/2026-11-16-7-39-24.png",
-      "assets/projects/windmills/sns-posters.jpg",
-      "assets/projects/windmills/sns-booth.jpg"
-    ],
-    "ribbon": "",
-    "links": [
-      {
-        "label": "윈드밀스 인스타그램",
-        "url": "https://www.instagram.com/kmu_windmills/"
-      }
-    ],
-    "reels": [
-      "assets/projects/windmills/reel-aubl.mp4",
-      "assets/projects/windmills/reel-homerun-1.mp4",
-      "assets/projects/windmills/reel-homerun-2.mp4",
-      "assets/projects/windmills/reel-mvp.mp4",
-      "assets/projects/windmills/reel-5.mp4"
-    ],
-    "smallImages": [
-      "assets/projects/windmills/01.jpg",
-      "assets/projects/windmills/02.jpg",
-      "assets/projects/windmills/2026-11-16-7-39-24.png",
-      "assets/projects/windmills/Kusf-3.png"
-    ]
-  },
-  {
     "slug": "pepperoni-pizza",
     "title": "[NC AI] Pepperoni Pizza",
     "sub": "AI Animation Film",
@@ -189,81 +55,8 @@ window.PROJECTS = [
         "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260922_0003800613"
       }
     ],
-    "ribbon": "with NC AI"
-  },
-  {
-    "slug": "jamong",
-    "title": "자몽 재개관&자치페스타 영상",
-    "sub": "AI Character Film for a Youth Center Reopening",
-    "date": "2026.11",
-    "cats": [
-      "Character",
-      "AI Video"
-    ],
-    "client": "군산 청소년 자치배움터 자몽",
-    "role": "Character design · AI video production · Sound",
-    "tools": "Nano Banana Pro (Higgsfield) · Kling · Seedance",
-    "desc": "운영이 잠시 중단됐던 군산 청소년 자치배움터 ‘자몽’의 재개관을 축하하는 영상입니다. 이곳에서 근무하던 선생님들의 의뢰로 만들었습니다. 이 공간에 추억이 있는 청소년과 청년들이 공감과 그리움, 감동을 느끼도록, 그들이 공간을 어떻게 쓰고 무엇을 했는지를 실제 공간 구석구석과 함께 보여주고자 했습니다. 자몽 캐릭터는 그 청소년들을 대표해 공간을 돌아다니고, 그 기억을 지금의 캐릭터가 영화관에서 영화로 보는 구조로 풀었습니다.",
-    "cover": "assets/projects/jamong/popcorn.jpg",
-    "compact": true,
-    "videos": [
-      "assets/projects/jamong/jamong-film.mp4"
-    ],
-    "images": [
-      "assets/projects/jamong/billiards.jpg",
-      "assets/projects/jamong/dance-room.jpg",
-      "assets/projects/jamong/band-room.jpg",
-      "assets/projects/jamong/studio.jpg",
-      "assets/projects/jamong/lounge.jpg",
-      "assets/projects/jamong/cinema-seat.jpg",
-      "assets/projects/jamong/popcorn.jpg",
-      "assets/projects/jamong/cinema-screen.jpg",
-      "assets/projects/jamong/coming-soon.jpg"
-    ],
-    "process": [
-      {
-        "t": "Concept",
-        "d": "과거의 기억을 ‘영화’로, 그것을 바라보는 현재를 ‘영화관의 관객’으로 설정했습니다. 캐릭터가 공간을 누비는 장면들이 스크린 속 영화가 되고, 마지막에 객석의 캐릭터가 그것을 보고 있는 구조입니다.",
-        "imgs": [
-          "assets/projects/jamong/cinema-screen.jpg"
-        ]
-      },
-      {
-        "t": "Character",
-        "d": "자몽을 모티프로 한 캐릭터를 디자인했습니다. 크레용과 망점 느낌의 손그림 질감, 큰 눈, 짧은 팔다리로 친근한 인상을 잡았습니다.",
-        "imgs": [
-          "assets/projects/jamong/studio.jpg"
-        ]
-      },
-      {
-        "t": "Backgrounds",
-        "d": "캐릭터가 등장할 공간별 배경 이미지를 확보했습니다."
-      },
-      {
-        "t": "Compositing",
-        "d": "Higgsfield에서 Nano Banana Pro로 배경 위에 캐릭터를 합성했습니다. 공간의 조명 방향과 색, 그림자, 초점 흐림을 캐릭터에 맞춰 그림체가 다른 캐릭터가 배경에 녹아들게 했습니다.",
-        "imgs": [
-          "assets/projects/jamong/billiards.jpg",
-          "assets/projects/jamong/dance-room.jpg",
-          "assets/projects/jamong/band-room.jpg",
-          "assets/projects/jamong/lounge.jpg"
-        ]
-      },
-      {
-        "t": "Video",
-        "d": "합성한 이미지를 Kling과 Seedance로 컷별 영상으로 만들었습니다.",
-        "imgs": [
-          "assets/projects/jamong/cinema-seat.jpg",
-          "assets/projects/jamong/popcorn.jpg",
-          "assets/projects/jamong/cinema-screen.jpg"
-        ]
-      },
-      {
-        "t": "Sound",
-        "d": "영상의 분위기가 살도록 음향 작업에 공을 들였습니다."
-      }
-    ],
-    "ribbon": ""
+    "ribbon": "with NC AI",
+    "featured": true
   },
   {
     "slug": "kt-wiz",
@@ -356,6 +149,213 @@ window.PROJECTS = [
         "d": "업스케일한 클립을 Premiere Pro에서 이어 붙였습니다. 용량이 커서 미리보기 재생이 되지 않아, 중간중간 저품질로 인코딩해 타이밍을 확인하며 맞췄습니다. 낮에서 밤으로 바뀌고 다시 처음 화면으로 돌아오는 약 30초 루핑 영상으로 완성했습니다."
       }
     ]
+  },
+  {
+    "slug": "windmills",
+    "title": "WINDMILLS SNS",
+    "sub": "Contents Design",
+    "date": "2026.03",
+    "cats": [
+      "Brand · Graphic"
+    ],
+    "role": "Art direction · 선수 포즈 디렉팅 · Graphic",
+    "cover": "assets/projects/windmills/1-4.png",
+    "desc": "2026 야구동아리 WINDMILLS의 SNS 콘텐츠 리뉴얼입니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다.",
+    "client": "국민대학교 WINDMILLS",
+    "images": [
+      "assets/projects/windmills/1-2.png",
+      "assets/projects/windmills/3-_1.png",
+      "assets/projects/windmills/1-3.png",
+      "assets/projects/windmills/01.jpg",
+      "assets/projects/windmills/02.jpg",
+      "assets/projects/windmills/Kusf-3.png",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/sns-posters.jpg",
+      "assets/projects/windmills/sns-booth.jpg"
+    ],
+    "ribbon": "",
+    "links": [
+      {
+        "label": "윈드밀스 인스타그램",
+        "url": "https://www.instagram.com/kmu_windmills/"
+      }
+    ],
+    "reels": [
+      "assets/projects/windmills/reel-aubl.mp4",
+      "assets/projects/windmills/reel-homerun-1.mp4",
+      "assets/projects/windmills/reel-homerun-2.mp4",
+      "assets/projects/windmills/reel-mvp.mp4",
+      "assets/projects/windmills/reel-5.mp4"
+    ],
+    "smallImages": [
+      "assets/projects/windmills/01.jpg",
+      "assets/projects/windmills/02.jpg",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/Kusf-3.png"
+    ]
+  },
+  {
+    "slug": "seia",
+    "title": "버추얼 아바타 SEIA",
+    "sub": "Original VTuber Avatar",
+    "date": "2026.11",
+    "cats": [
+      "Character",
+      "3D · XR"
+    ],
+    "role": "Character design · Story · Art direction · Texture painting",
+    "tools": "Higgsfield · Midjourney (컨셉 아트 생성) · Tripo · Blender · Unity · UniVRM · three.js · MediaPipe · Claude (AI agent)",
+    "cover": "assets/seia/cover2.jpg",
+    "desc": "기사단 시험장을 잘못 찾아와 아이돌이 된  ‘세이아’. 캐릭터의 설정과 성격을 기획하고, 실제로 움직이는 3D 아바타로 만들었습니다. 아래에서 춤을 추게 하거나 윙크를 시켜 보고, 웹캠을 켜면 직접 세이아가 되어 볼 수 있습니다. 모델 정리와 리깅, 웹 구현은 AI 에이전트(Claude)와 함께 이틀 동안 진행했습니다. 춤 모션은 직접 만든 것이 아니라, 아이리제 ‘HEART CRUSH’ 댄스 모션(FBX)을 세이아의 뼈대에 리타게팅한 것입니다.",
+    "images": [
+      "assets/seia/seia_full.png",
+      "assets/seia/seia_back.png",
+      "assets/seia/seia_tpose.png"
+    ],
+    "process": [
+      {
+        "t": "Concept",
+        "d": "핑크 헤어에 여우 귀, 땋은 머리, 별 머리핀. 판타지 아머 느낌의 아이돌 의상으로 캐릭터 방향을 잡았습니다. 3D로 옮길 것을 처음부터 염두에 두고 디자인을 골랐습니다. 천처럼 흩날리는 요소를 줄여 리깅 부담을 낮추고, 대신 귀와 머리카락을 돋보이게 해 모션에 생동감을 줄 수 있게 했습니다. 상의가 몸에 붙는 디자인이라 메시 충돌이 적고 연산량도 줄어듭니다.",
+        "imgs": [],
+        "prompt": "character turnaround sheet, the same idol champion shown in front view, side view and back view, full body, T-pose with arms straight out horizontally, fingers spread apart, legs slightly apart, neutral expression, empty hands, stylized fantasy MOBA game character, hand-painted textures, fabric tail hanging straight down, twin braids hanging behind shoulders, flat even lighting, plain white background, orthographic view, consistent proportions across views.",
+        "img": "assets/seia/wf_concept_turnaround.jpg"
+      },
+      {
+        "t": "AI base mesh",
+        "d": "Tripo로 얼굴, 헤어, 몸, 건틀릿 파츠를 따로 생성했습니다. 초기 생성 모델은 면이 깨져 있고 좌우가 어긋나 있어 그대로는 쓸 수 없기 때문에 파츠별 생성이 필수적입니다.",
+        "imgs": [
+          "assets/seia/wf_gauntlet_a.jpg",
+          "assets/seia/wf_gauntlet_b.jpg",
+          "assets/projects/seia/hf_20261113_201654_d5fa7380-3c13-43c9-b6.png"
+        ]
+      },
+      {
+        "t": "Cleanup in Blender",
+        "d": "파츠를 하나로 조립하고 목 이음새, 손목 연결부, 등 코르셋의 떠 있던 끈 조각, 어깨 비대칭, 머리끝과 치마의 겹침을 정리했습니다.",
+        "img": "assets/seia/process_corset.png",
+        "imgs": []
+      },
+      {
+        "t": "Rig & weights",
+        "d": "휴머노이드 본에 더해 땋은 머리, 옆머리, 귀, 치마에 흔들림용 본을 추가했습니다. 팔꿈치는 분할선을 늘리고 가중치 폭을 좁혀 ‘휘는’ 대신 ‘접히게’ 고쳤고, 손가락 15개 관절을 양손 모두 리깅했습니다.",
+        "img": "assets/seia/process_elbow.png",
+        "imgs": []
+      },
+      {
+        "t": "Expressions",
+        "d": "눈 깜빡임, 눈웃음, 눈썹, 모음 입모양, 귀 감정 모션까지 17개 셰이프 키를 만들고 기쁨, 화남, 슬픔, 놀람 표정으로 묶었습니다.",
+        "img": "assets/projects/seia/2026-11-16-1-29-47.png"
+      },
+      {
+        "t": "Texture painting",
+        "d": "AI 텍스처의 얼룩과 번짐을 정리하고, 등 코르셋 끈을 새로 그리고, 건틀릿 색을 의상 팔레트에 맞춘 뒤 Blender에서 직접 페인팅으로 마무리했습니다.",
+        "img": "assets/seia/process_hand.png"
+      },
+      {
+        "t": "Toon shading & VRM",
+        "d": "Unity에서 MToon 셰이더로 밝고 부드러운 툰 룩을 잡고, 스프링 본과 콜라이더를 세팅해 VRM 1.0으로 내보냈습니다.",
+        "img": "assets/projects/seia/2026-11-16-1-39-01.png"
+      },
+      {
+        "t": "Tracking test",
+        "d": "웹캠 모션 캡처 앱에서 실제로 움직여 보며 입 크기, 눈 깜빡임 버그, 손 크기, 팔 접힘을 반복해서 고쳤습니다."
+      },
+      {
+        "t": "Motion",
+        "d": "춤 모션은 직접 제작하지 않았습니다. 아이리제의 HEART CRUSH 댄스 모션(FBX)을 가져와 세이아의 뼈대에 맞게 리타게팅하는 작업만 했습니다. 이외의 모션(숨쉬기, 눈 깜빡임, 귀 털기, 팔 흔들림, 윙크)은 코드로 직접 만들었습니다."
+      },
+      {
+        "t": "On the web",
+        "d": "모델을 63MB에서 13MB로 줄이고, three-vrm과 MediaPipe로 브라우저 안에서 표정·고개·팔을 따라 하게 만들었습니다. 설치 없이 이 사이트에서 바로 체험할 수 있습니다."
+      }
+    ],
+    "banner": "assets/seia/banner2.jpg",
+    "live": "seia.html",
+    "tallImages": true,
+    "liveBg": "assets/seia/live_bg.jpg",
+    "demoVideo": "assets/seia/webcam-demo.mp4",
+    "liveText": "웹캠을 켜면 세이아가 당신의 표정과 손을 따라 합니다.",
+    "storyWorld": "커튼콜 왕국",
+    "storyQuote": "“출정 준비 완료! …앗, 여긴 왜 조명이 있나요?”",
+    "storyText": "커튼콜 왕국에서는 밤하늘의 별이 관객입니다. 별들은 무대가 즐거우면 박수를 치며 더 밝게 빛나고, 그 빛으로 마을에 불이 켜지고 꽃이 핍니다. 그래서 이 나라의 영웅은 무대에 올라 별을 즐겁게 하는 아이돌입니다.\n세이아는 시골 여우 마을에서 온 신인 아이돌입니다. 마을을 지키는 기사단이었던 엄마를 동경해 입단 시험을 보러 왔다가 줄을 잘못 서서 아이돌 오디션장에 들어갔고, 무술 시범으로  선보인 발차기가 별들에게 독특한 안무로 통해 합격했습니다. 본인은 아직도 기사단에 들어온 줄 압니다. 공연은 ‘출정’, 리허설은 ‘훈련’, 팬은 ‘아군’, 앵콜은 ‘증원 요청’이라고 부르는 과격한 말투를 가졌습니다.",
+    "storyTraits": "여우 귀 | 객석의 가장 작은 박수 소리까지 듣습니다. 기분이 귀에 다 드러나서 거짓말을 못 합니다.\n별 머리핀 | 첫 무대를 본 별 하나가 신나서 떨어졌다가 돌아가지 않고 머리에 붙어 삽니다. 세이아의 1호 팬입니다.\n땋은 머리 | 엄마와의 추억을 생각하며 매일 아침 직접 땋지만, 엄마가 땋아준 머리처럼 단정하지 못합니다.\n갑옷 의상 | 기사단인 줄 알고 단단한 갑옷을 주문해버렸습니다. 보다 못한 의상팀이 리본과 프릴을 달면 방어력이 올라간다고 설득해서 지금의 리폼된 의상을 더 좋아합니다.\n건틀릿 | 하이파이브 전용입니다. 자신의 힘 때문에 팬의 손이 아플까 봐 낀다지만 진짜인지는 알 수 없습니다.\n윙크 | 활 선생님에게 한쪽 눈을 감으면 조준이 잘된다고 배워서, 이것을 필살기로 알고 있습니다.",
+    "planLabel": "현재 기획안",
+    "planNotes": "타깃 | 버추얼 아이돌을 깊이 즐기는 20~30대 여성 팬\n핵심 매력 | 바보 같은데 귀엽고, 그런데 강합니다. 엉뚱한 착각을 끝까지 진지하게 밀고 나가는 모습과, 엄마와의 애착 관계에서 오는 공감대를 중심에 둡니다.\n컬러 | 핑크, 와인, 골드 세 가지를 중심으로 씁니다.\n3D팀 전달 기준 | 손은 작게, 팔꿈치는 휘지 않고 접히게, 장갑은 팔 위로 오게, 건틀릿은 의상 팔레트에 맞춘 채도로, 얼굴은 그림자가 지지 않는 플랫 툰 셰이딩으로. 실제 제작 중에 3D 결과물을 보며 수정을 요청한 항목들입니다.\n데뷔 방송 | 오디션 현장을 다시 재현합니다. 세이아는 여전히 기사단 시험인 줄 알고, 자신의 장비와 무기를 하나씩 자랑합니다.\n주 콘텐츠 1 . 오늘의 훈련 | 게임 방송입니다. 세이아는 게임을 실전 훈련으로 믿고 임하며, 지면 '전술적 후퇴'라고 우깁니다. 방송 끝에 그날의 훈련 성과를 스스로 보고합니다.\n주 콘텐츠 2 . 엄마에게 보내는 전황 보고 | 방송을 마치며 그날 있었던 일을 엄마에게 보내는 편지로 읽습니다. 착각투성이 보고가 웃음을 만들고, 엄마 이야기가 공감대를 만듭니다.\n주 콘텐츠 3 . 아군 모집 | 시청자를 ‘아군’으로 임명해 함께 싸우는 참여형 코너입니다. 세이아가 채팅에 온 팬에게 계급과 임무를 붙여 주고, 모인 아군과 마인크래프트 같은 게임에서 팀 전투에 나섭니다. 팬 수십 명이 크리에이터와 한 팀이 되어 다른 팬덤과 겨루는 요즘의 대규모 참여 콘텐츠를 세이아의 ‘출정’으로 가져옵니다.\n하지 않는 것 | 뒤로 미루지 않습니다. 남을 욕하지 않습니다. “할 수 없다”고 말하지 않습니다.\n목소리와 연기 | 까랑까랑하고 당찬 톤. 틀린 말도 큰 소리로 자신 있게 하는 캐릭터라, 기죽지 않는 목소리가 어울립니다.",
+    "coverPos": "78% 50%"
+  },
+  {
+    "slug": "jamong",
+    "title": "자몽 재개관&자치페스타 영상",
+    "sub": "AI Character Film for a Youth Center Reopening",
+    "date": "2026.11",
+    "cats": [
+      "Character",
+      "AI Video"
+    ],
+    "client": "군산 청소년 자치배움터 자몽",
+    "role": "Character design · AI video production · Sound",
+    "tools": "Nano Banana Pro (Higgsfield) · Kling · Seedance",
+    "desc": "운영이 잠시 중단됐던 군산 청소년 자치배움터 ‘자몽’의 재개관을 축하하는 영상입니다. 이곳에서 근무하던 선생님들의 의뢰로 만들었습니다. 이 공간에 추억이 있는 청소년과 청년들이 공감과 그리움, 감동을 느끼도록, 그들이 공간을 어떻게 쓰고 무엇을 했는지를 실제 공간 구석구석과 함께 보여주고자 했습니다. 자몽 캐릭터는 그 청소년들을 대표해 공간을 돌아다니고, 그 기억을 지금의 캐릭터가 영화관에서 영화로 보는 구조로 풀었습니다.",
+    "cover": "assets/projects/jamong/popcorn.jpg",
+    "compact": true,
+    "videos": [
+      "assets/projects/jamong/jamong-film.mp4"
+    ],
+    "images": [
+      "assets/projects/jamong/billiards.jpg",
+      "assets/projects/jamong/dance-room.jpg",
+      "assets/projects/jamong/band-room.jpg",
+      "assets/projects/jamong/studio.jpg",
+      "assets/projects/jamong/lounge.jpg",
+      "assets/projects/jamong/cinema-seat.jpg",
+      "assets/projects/jamong/popcorn.jpg",
+      "assets/projects/jamong/cinema-screen.jpg",
+      "assets/projects/jamong/coming-soon.jpg"
+    ],
+    "process": [
+      {
+        "t": "Concept",
+        "d": "과거의 기억을 ‘영화’로, 그것을 바라보는 현재를 ‘영화관의 관객’으로 설정했습니다. 캐릭터가 공간을 누비는 장면들이 스크린 속 영화가 되고, 마지막에 객석의 캐릭터가 그것을 보고 있는 구조입니다.",
+        "imgs": [
+          "assets/projects/jamong/cinema-screen.jpg"
+        ]
+      },
+      {
+        "t": "Character",
+        "d": "자몽을 모티프로 한 캐릭터를 디자인했습니다. 크레용과 망점 느낌의 손그림 질감, 큰 눈, 짧은 팔다리로 친근한 인상을 잡았습니다.",
+        "imgs": [
+          "assets/projects/jamong/studio.jpg"
+        ]
+      },
+      {
+        "t": "Backgrounds",
+        "d": "캐릭터가 등장할 공간별 배경 이미지를 확보했습니다."
+      },
+      {
+        "t": "Compositing",
+        "d": "Higgsfield에서 Nano Banana Pro로 배경 위에 캐릭터를 합성했습니다. 공간의 조명 방향과 색, 그림자, 초점 흐림을 캐릭터에 맞춰 그림체가 다른 캐릭터가 배경에 녹아들게 했습니다.",
+        "imgs": [
+          "assets/projects/jamong/billiards.jpg",
+          "assets/projects/jamong/dance-room.jpg",
+          "assets/projects/jamong/band-room.jpg",
+          "assets/projects/jamong/lounge.jpg"
+        ]
+      },
+      {
+        "t": "Video",
+        "d": "합성한 이미지를 Kling과 Seedance로 컷별 영상으로 만들었습니다.",
+        "imgs": [
+          "assets/projects/jamong/cinema-seat.jpg",
+          "assets/projects/jamong/popcorn.jpg",
+          "assets/projects/jamong/cinema-screen.jpg"
+        ]
+      },
+      {
+        "t": "Sound",
+        "d": "영상의 분위기가 살도록 음향 작업에 공을 들였습니다."
+      }
+    ],
+    "ribbon": ""
   },
   {
     "slug": "gumiho",
