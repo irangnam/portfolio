@@ -12,7 +12,7 @@ window.PROJECTS = [
     "role": "Character design · Story · Art direction · Texture painting",
     "tools": "Higgsfield · Midjourney (컨셉 아트 생성) · Tripo · Blender · Unity · UniVRM · three.js · MediaPipe · Claude (AI agent)",
     "cover": "assets/seia/cover2.jpg",
-    "desc": "기사단 시험장을 잘못 찾아와 아이돌이 된  ‘세이아’. 캐릭터의 설정과 성격을 기획하고, 실제로 움직이는 3D 아바타로 만들었습니다. 아래에서 춤을 추게 하거나 윙크를 시켜 보고, 웹캠을 켜면 직접 세이아가 되어 볼 수 있습니다. 모델 정리와 리깅, 웹 구현은 AI 에이전트(Claude)와 함께 이틀 동안 진행했습니다.",
+    "desc": "기사단 시험장을 잘못 찾아와 아이돌이 된  ‘세이아’. 캐릭터의 설정과 성격을 기획하고, 실제로 움직이는 3D 아바타로 만들었습니다. 아래에서 춤을 추게 하거나 윙크를 시켜 보고, 웹캠을 켜면 직접 세이아가 되어 볼 수 있습니다. 모델 정리와 리깅, 웹 구현은 AI 에이전트(Claude)와 함께 이틀 동안 진행했습니다. 춤 모션은 직접 만든 것이 아니라, 아이리제 ‘HEART CRUSH’ 댄스 모션(FBX)을 세이아의 뼈대에 리타게팅한 것입니다.",
     "images": [
       "assets/seia/seia_full.png",
       "assets/seia/seia_back.png",
@@ -68,7 +68,7 @@ window.PROJECTS = [
       },
       {
         "t": "Motion",
-        "d": "아이리제의 HEART CRUSH 댄스 모션(FBX)을 세이아의 뼈대에 맞게 리타게팅해 춤을 추게 했습니다. 이외의 모션(숨쉬기, 눈 깜빡임, 귀 털기, 팔 흔들림)은 코드로 직접 만들었습니다."
+        "d": "춤 모션은 직접 제작하지 않았습니다. 아이리제의 HEART CRUSH 댄스 모션(FBX)을 가져와 세이아의 뼈대에 맞게 리타게팅하는 작업만 했습니다. 이외의 모션(숨쉬기, 눈 깜빡임, 귀 털기, 팔 흔들림, 윙크)은 코드로 직접 만들었습니다."
       },
       {
         "t": "On the web",
@@ -89,6 +89,50 @@ window.PROJECTS = [
     "planLabel": "현재 기획안",
     "planNotes": "타깃 | 버추얼 아이돌을 깊이 즐기는 20~30대 여성 팬\n핵심 매력 | 바보 같은데 귀엽고, 그런데 강합니다. 엉뚱한 착각을 끝까지 진지하게 밀고 나가는 모습과, 엄마와의 애착 관계에서 오는 공감대를 중심에 둡니다.\n컬러 | 핑크, 와인, 골드 세 가지를 중심으로 씁니다.\n3D팀 전달 기준 | 손은 작게, 팔꿈치는 휘지 않고 접히게, 장갑은 팔 위로 오게, 건틀릿은 의상 팔레트에 맞춘 채도로, 얼굴은 그림자가 지지 않는 플랫 툰 셰이딩으로. 실제 제작 중에 3D 결과물을 보며 수정을 요청한 항목들입니다.\n데뷔 방송 | 오디션 현장을 다시 재현합니다. 세이아는 여전히 기사단 시험인 줄 알고, 자신의 장비와 무기를 하나씩 자랑합니다.\n주 콘텐츠 1 . 오늘의 훈련 | 게임 방송입니다. 세이아는 게임을 실전 훈련으로 믿고 임하며, 지면 '전술적 후퇴'라고 우깁니다. 방송 끝에 그날의 훈련 성과를 스스로 보고합니다.\n주 콘텐츠 2 . 엄마에게 보내는 전황 보고 | 방송을 마치며 그날 있었던 일을 엄마에게 보내는 편지로 읽습니다. 착각투성이 보고가 웃음을 만들고, 엄마 이야기가 공감대를 만듭니다.\n주 콘텐츠 3 . 아군 모집 | 시청자를 ‘아군’으로 임명해 함께 싸우는 참여형 코너입니다. 세이아가 채팅에 온 팬에게 계급과 임무를 붙여 주고, 모인 아군과 마인크래프트 같은 게임에서 팀 전투에 나섭니다. 팬 수십 명이 크리에이터와 한 팀이 되어 다른 팬덤과 겨루는 요즘의 대규모 참여 콘텐츠를 세이아의 ‘출정’으로 가져옵니다.\n하지 않는 것 | 뒤로 미루지 않습니다. 남을 욕하지 않습니다. “할 수 없다”고 말하지 않습니다.\n목소리와 연기 | 까랑까랑하고 당찬 톤. 틀린 말도 큰 소리로 자신 있게 하는 캐릭터라, 기죽지 않는 목소리가 어울립니다.",
     "coverPos": "78% 50%"
+  },
+  {
+    "slug": "windmills",
+    "title": "WINDMILLS SNS",
+    "sub": "Contents Design",
+    "date": "2026.03",
+    "cats": [
+      "Brand · Graphic"
+    ],
+    "role": "Art direction · 선수 포즈 디렉팅 · Graphic",
+    "cover": "assets/projects/windmills/1-4.png",
+    "desc": "2026 야구동아리 WINDMILLS의 SNS 콘텐츠 리뉴얼입니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다.",
+    "client": "국민대학교 WINDMILLS",
+    "images": [
+      "assets/projects/windmills/1-2.png",
+      "assets/projects/windmills/3-_1.png",
+      "assets/projects/windmills/1-3.png",
+      "assets/projects/windmills/01.jpg",
+      "assets/projects/windmills/02.jpg",
+      "assets/projects/windmills/Kusf-3.png",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/sns-posters.jpg",
+      "assets/projects/windmills/sns-booth.jpg"
+    ],
+    "ribbon": "",
+    "links": [
+      {
+        "label": "윈드밀스 인스타그램",
+        "url": "https://www.instagram.com/kmu_windmills/"
+      }
+    ],
+    "reels": [
+      "assets/projects/windmills/reel-aubl.mp4",
+      "assets/projects/windmills/reel-homerun-1.mp4",
+      "assets/projects/windmills/reel-homerun-2.mp4",
+      "assets/projects/windmills/reel-mvp.mp4",
+      "assets/projects/windmills/reel-5.mp4"
+    ],
+    "smallImages": [
+      "assets/projects/windmills/01.jpg",
+      "assets/projects/windmills/02.jpg",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/Kusf-3.png"
+    ]
   },
   {
     "slug": "pepperoni-pizza",
@@ -222,64 +266,6 @@ window.PROJECTS = [
     "ribbon": ""
   },
   {
-    "slug": "goedam",
-    "title": "움직이는 괴담극장",
-    "sub": "군산 미스터리 투어 브랜딩 · 지도 일러스트",
-    "date": "2025",
-    "cats": [
-      "Illustration",
-      "Brand · Graphic"
-    ],
-    "role": "투어 기획 · 가이드 매뉴얼 · Branding · Hand-drawn illustration · Lettering",
-    "tools": "Procreate",
-    "desc": "군산의 밤거리를 괴담의 무대로 바꾸는 나이트 투어 ‘움직이는 괴담극장’의 브랜딩입니다. 1박 2일 여행 코스 가운데 밤 시간을 미스터리 투어로 기획했고, 귀신이나 저승사자 대신 도시 곳곳을 돌아다니는 쥐를 해설자로 세웠습니다. 타이틀 글자와 장소 카드, 투어 지도는 AI 없이 모두 손으로 그렸습니다.",
-    "cover": "assets/projects/goedam/poster.jpg",
-    "images": [
-      "assets/projects/goedam/map.jpg",
-      "assets/projects/goedam/poster.jpg",
-      "assets/projects/goedam/title.jpg"
-    ],
-    "stickers": [
-      "assets/projects/goedam/st-traveler.webp",
-      "assets/projects/goedam/st-brewery.webp",
-      "assets/projects/goedam/st-hand.webp",
-      "assets/projects/goedam/st-reservoir.webp",
-      "assets/projects/goedam/st-house.webp"
-    ],
-    "client": "국민대학교 정보디자인 수업 과제",
-    "process": [
-      {
-        "t": "Tour planning",
-        "d": "군산역 광장에서 밝게 시작해 구 백화양조, 적산가옥으로 갈수록 긴장을 높이고, 마지막 은파(미제방죽)에서 풀어 주는 저녁 7시부터 10시 반까지의 코스를 짰습니다. 두려움이 안전하게 풀릴 때 즐거움으로 바뀐다는 점을 중심에 두고, 가이드의 말투와 의성어, 손전등 연출, 안전 체크리스트까지 가이드 매뉴얼로 정리했습니다."
-      },
-      {
-        "t": "Tone & color",
-        "d": "죽을 것 같은 공포가 아니라 감당할 수 있는 공포를 기준으로 잡았습니다. 성격 키워드는 오싹한, 유쾌한, 강렬한. 슬로건은 “막이 오르면, 도시가 무대가 된다”입니다. 근대 건축과 낡은 극장을 떠올리게 하는 짙은 녹색, 붉은색, 회백색 세 가지로 색을 좁혔습니다. 분위기를 찾는 단계에서만 AI 이미지를 참고용으로 만들어 보았습니다.",
-        "img": "assets/projects/goedam/palette.jpg"
-      },
-      {
-        "t": "Narrator",
-        "d": "귀신, 유령, 저승사자는 진부하고 군산의 근대 건축과도 어울리지 않는다고 판단했습니다. 대신 도시의 음침한 곳을 은밀하게 돌아다니는 쥐를 골라, 무대 위 해설자이자 트릭스터 역할을 맡겼습니다. 낯설고 기묘하지만 어딘가 친근한 인상을 목표로 그렸습니다.",
-        "img": "assets/projects/goedam/sketch-mouse.jpg"
-      },
-      {
-        "t": "Lettering",
-        "d": "기성 한글 폰트를 비교해 보고 한글 블랙레터를 참고한 뒤, 타이틀 ‘괴담극장’은 직접 그렸습니다. 획 끝을 날카롭게 빼서 오래된 극장 간판 같은 느낌을 냈습니다.",
-        "img": "assets/projects/goedam/sketch-title.jpg"
-      },
-      {
-        "t": "Cards & map",
-        "d": "장소마다 눈과 척추뼈 장식을 두른 카드를 한 장씩 그리고, 낡은 종이 지도 위에 카드와 쪽지, 쥐를 배치해 투어 지도를 완성했습니다. 쪽지에는 각 장소에서 듣게 될 이야기의 첫 문장을 적어 궁금하게 만들었습니다."
-      }
-    ],
-    "banner": "assets/projects/goedam/poster.jpg",
-    "narrow": true,
-    "pairImages": [
-      "assets/projects/goedam/source1.jpg",
-      "assets/projects/goedam/source2.jpg"
-    ]
-  },
-  {
     "slug": "kt-wiz",
     "title": "kt wiz 미디어월 AI 영상",
     "sub": "AI Video for the kt wiz park Media Wall & Media Facade",
@@ -406,6 +392,64 @@ window.PROJECTS = [
     "planNotes": "시놉시스 | 폭우 몰아치는 막사, 국가 기밀 병기 ‘구미호’가 탈출했다. 피 냄새가 번지며 옛 전장이 눈앞에 살아난다. 그런데… 생사를 함께한 동료가 수상하다. 그것은 전우인가, 위장한 구미호인가?\nSynopsis | Rain lashes the barracks as the top-secret weapon “Gumiho” escapes. The scent of blood drifts in, and the old battlefield flares back to life. But the comrade who shared my battles now feels… wrong. Is it a trusted soldier—or the shape-shifting Gumiho in disguise?\n남이랑 NAM IRANG | 안녕하세요! ‘경로당홍삼캔디도둑(@nytrcak)’으로 활동하는 크리에이터 남이랑입니다. 엉뚱하고 발칙한 아이디어부터 무겁고 진지한 주제까지 모두 즐기며, SNS를 실험실 삼아 뭐든지 도전하는 중입니다. 제 작품이 궁금하시다면 언제든 캐럿과 인스타그램을 방문해주세요! · Carat @oiiaii · Instagram @nytrcak\n도울린 DOULIN | 영화, 글, 이미지, 게임 등 여러 장르의 콘텐츠를 오래 즐겨 온 크리에이터. 글과 영상, 웹사이트부터 커뮤니티와 브랜드까지 기획하고 만듭니다. · Carat @by_doulin · Instagram @by_doulin"
   },
   {
+    "slug": "goedam",
+    "title": "움직이는 괴담극장",
+    "sub": "군산 미스터리 투어 브랜딩 · 지도 일러스트",
+    "date": "2025",
+    "cats": [
+      "Illustration",
+      "Brand · Graphic"
+    ],
+    "role": "투어 기획 · 가이드 매뉴얼 · Branding · Hand-drawn illustration · Lettering",
+    "tools": "Procreate",
+    "desc": "군산의 밤거리를 괴담의 무대로 바꾸는 나이트 투어 ‘움직이는 괴담극장’의 브랜딩입니다. 1박 2일 여행 코스 가운데 밤 시간을 미스터리 투어로 기획했고, 귀신이나 저승사자 대신 도시 곳곳을 돌아다니는 쥐를 해설자로 세웠습니다. 타이틀 글자와 장소 카드, 투어 지도는 AI 없이 모두 손으로 그렸습니다.",
+    "cover": "assets/projects/goedam/poster.jpg",
+    "images": [
+      "assets/projects/goedam/map.jpg",
+      "assets/projects/goedam/poster.jpg",
+      "assets/projects/goedam/title.jpg"
+    ],
+    "stickers": [
+      "assets/projects/goedam/st-traveler.webp",
+      "assets/projects/goedam/st-brewery.webp",
+      "assets/projects/goedam/st-hand.webp",
+      "assets/projects/goedam/st-reservoir.webp",
+      "assets/projects/goedam/st-house.webp"
+    ],
+    "client": "국민대학교 정보디자인 수업 과제",
+    "process": [
+      {
+        "t": "Tour planning",
+        "d": "군산역 광장에서 밝게 시작해 구 백화양조, 적산가옥으로 갈수록 긴장을 높이고, 마지막 은파(미제방죽)에서 풀어 주는 저녁 7시부터 10시 반까지의 코스를 짰습니다. 두려움이 안전하게 풀릴 때 즐거움으로 바뀐다는 점을 중심에 두고, 가이드의 말투와 의성어, 손전등 연출, 안전 체크리스트까지 가이드 매뉴얼로 정리했습니다."
+      },
+      {
+        "t": "Tone & color",
+        "d": "죽을 것 같은 공포가 아니라 감당할 수 있는 공포를 기준으로 잡았습니다. 성격 키워드는 오싹한, 유쾌한, 강렬한. 슬로건은 “막이 오르면, 도시가 무대가 된다”입니다. 근대 건축과 낡은 극장을 떠올리게 하는 짙은 녹색, 붉은색, 회백색 세 가지로 색을 좁혔습니다. 분위기를 찾는 단계에서만 AI 이미지를 참고용으로 만들어 보았습니다.",
+        "img": "assets/projects/goedam/palette.jpg"
+      },
+      {
+        "t": "Narrator",
+        "d": "귀신, 유령, 저승사자는 진부하고 군산의 근대 건축과도 어울리지 않는다고 판단했습니다. 대신 도시의 음침한 곳을 은밀하게 돌아다니는 쥐를 골라, 무대 위 해설자이자 트릭스터 역할을 맡겼습니다. 낯설고 기묘하지만 어딘가 친근한 인상을 목표로 그렸습니다.",
+        "img": "assets/projects/goedam/sketch-mouse.jpg"
+      },
+      {
+        "t": "Lettering",
+        "d": "기성 한글 폰트를 비교해 보고 한글 블랙레터를 참고한 뒤, 타이틀 ‘괴담극장’은 직접 그렸습니다. 획 끝을 날카롭게 빼서 오래된 극장 간판 같은 느낌을 냈습니다.",
+        "img": "assets/projects/goedam/sketch-title.jpg"
+      },
+      {
+        "t": "Cards & map",
+        "d": "장소마다 눈과 척추뼈 장식을 두른 카드를 한 장씩 그리고, 낡은 종이 지도 위에 카드와 쪽지, 쥐를 배치해 투어 지도를 완성했습니다. 쪽지에는 각 장소에서 듣게 될 이야기의 첫 문장을 적어 궁금하게 만들었습니다."
+      }
+    ],
+    "banner": "assets/projects/goedam/poster.jpg",
+    "narrow": true,
+    "pairImages": [
+      "assets/projects/goedam/source1.jpg",
+      "assets/projects/goedam/source2.jpg"
+    ]
+  },
+  {
     "slug": "scream",
     "title": "SCREAM!",
     "sub": "Festival Design",
@@ -422,50 +466,6 @@ window.PROJECTS = [
       "assets/projects/scream/02.jpg",
       "assets/projects/scream/03.jpg",
       "assets/projects/scream/04.jpg"
-    ]
-  },
-  {
-    "slug": "windmills",
-    "title": "WINDMILLS SNS",
-    "sub": "Contents Design",
-    "date": "2026.03",
-    "cats": [
-      "Brand · Graphic"
-    ],
-    "role": "Art direction · 선수 포즈 디렉팅 · Graphic",
-    "cover": "assets/projects/windmills/1-4.png",
-    "desc": "2026 야구동아리 WINDMILLS의 SNS 콘텐츠 리뉴얼입니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다.",
-    "client": "국민대학교 WINDMILLS",
-    "images": [
-      "assets/projects/windmills/1-2.png",
-      "assets/projects/windmills/3-_1.png",
-      "assets/projects/windmills/1-3.png",
-      "assets/projects/windmills/01.jpg",
-      "assets/projects/windmills/02.jpg",
-      "assets/projects/windmills/Kusf-3.png",
-      "assets/projects/windmills/2026-11-16-7-39-24.png",
-      "assets/projects/windmills/sns-posters.jpg",
-      "assets/projects/windmills/sns-booth.jpg"
-    ],
-    "ribbon": "",
-    "links": [
-      {
-        "label": "윈드밀스 인스타그램",
-        "url": "https://www.instagram.com/kmu_windmills/"
-      }
-    ],
-    "reels": [
-      "assets/projects/windmills/reel-aubl.mp4",
-      "assets/projects/windmills/reel-homerun-1.mp4",
-      "assets/projects/windmills/reel-homerun-2.mp4",
-      "assets/projects/windmills/reel-mvp.mp4",
-      "assets/projects/windmills/reel-5.mp4"
-    ],
-    "smallImages": [
-      "assets/projects/windmills/01.jpg",
-      "assets/projects/windmills/02.jpg",
-      "assets/projects/windmills/2026-11-16-7-39-24.png",
-      "assets/projects/windmills/Kusf-3.png"
     ]
   },
   {
