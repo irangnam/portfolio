@@ -158,9 +158,9 @@ window.PROJECTS = [
     "cats": [
       "Brand · Graphic"
     ],
-    "role": "Art direction · 선수 포즈 디렉팅 · Graphic",
+    "role": "브랜딩 · 콘텐츠 기획 · 그래픽 · 선수 포즈 디렉팅 · 릴스 제작 (전 과정 단독 진행)",
     "cover": "assets/projects/windmills/1-4.png",
-    "desc": "2026 야구동아리 WINDMILLS의 SNS 콘텐츠 리뉴얼입니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다.",
+    "desc": "2026 야구동아리 WINDMILLS의 SNS 콘텐츠 리뉴얼입니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다. 리뉴얼 이후 게시물 좋아요는 20개 안팎에서 60개 정도로 늘었고, 팔로워도 500명 미만에서 500명 이상으로 늘었습니다.",
     "client": "국민대학교 WINDMILLS",
     "images": [
       "assets/projects/windmills/1-2.png",
@@ -597,8 +597,8 @@ window.PLAYER = {
   "name": "IRANG NAM",
   "nameKo": "남이랑",
   "klass": "DESIGNER",
-  "bio": "AI로 영상과 SNS 콘텐츠를 기획하고 제작하는 디자이너 남이랑입니다.",
-  "focus": "AI Video · Short-form & SNS Content · Storyboard · Brand Graphic · Character Design",
+  "bio": "AI를 활용해 영상과 브랜드 콘텐츠를 만드는 디자이너 남이랑입니다.",
+  "focus": "AI Video · Brand Content · Graphic · Character Design",
   "education": [
     "국민대학교 조형대학 AI디자인학과",
     "국민대학교 경영대학 경영학과 (복수전공)"
@@ -652,7 +652,7 @@ window.PLAYER = {
   ],
   "email": "skadlfkd0203@gmail.com",
   "instagram": "nytrcak",
-  "heroLine": "I'm [Irang Nam], an AI video creator. I plan, generate and edit short-form video and social content — from storyboard to final cut.",
-  "aboutLine": "기획과 스토리보드부터 [AI 생성, 편집, 사운드까지] 직접 만듭니다.",
-  "bio2": "국민대학교 조형대학 AI디자인학과에서 공부하고 있습니다. NC AI와 함께한 AI 애니메이션, kt wiz 파크 미디어월 영상 프로젝트에 참여했고, 야구동아리 WINDMILLS의 SNS 콘텐츠와 릴스를 만들었습니다. 캐릭터 디자인과 브랜드 그래픽 작업도 함께 해 왔습니다."
+  "heroLine": "I'm [Irang Nam], a designer working with AI video and brand content.",
+  "aboutLine": "보는 사람에게 [잘 전달되는 콘텐츠]를 고민합니다.",
+  "bio2": "국민대학교 조형대학 AI디자인학과에서 공부하고 있습니다. NC AI, kt wiz와 함께한 AI 영상 프로젝트에 참여했고, 야구동아리 WINDMILLS의 브랜딩과 콘텐츠 제작을 맡았습니다. 캐릭터 디자인과 그래픽 작업도 함께 하고 있습니다."
 };
