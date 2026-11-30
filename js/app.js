@@ -107,6 +107,7 @@
         ${p.demoVideo ? `<figure class="demo-fig"><video class="demo" data-src="${esc(p.demoVideo)}" muted loop playsinline disablepictureinpicture preload="none"></video><figcaption>웹캠 체험 녹화 — 표정, 고개, 손을 따라 하는 모습</figcaption></figure>` : ""}`) : ""}
         ${p.planNotes ? `<section class="story plan"><div class="sec-head"><h2>${esc(p.planTitle || "Planning")}</h2>${p.planLabel ? `<span class="num">${esc(p.planLabel)}</span>` : ""}</div>
           <dl class="kv">${p.planNotes.split(/\n+/).map(l => l.split("|")).filter(x => x.length > 1).map(x => `<dt>${esc(x[0].trim())}</dt><dd>${esc(x.slice(1).join("|").trim())}</dd>`).join("")}</dl></section>` : ""}
+        ${(p.reels || []).length ? `<div class="sec-head reels-head"><h2>Reels</h2><span class="num">${p.reels.length} clips</span></div><div class="reels" id="reels"></div>` : ""}
         <div class="gal${p.narrow ? " narrow" : ""}" id="gal"></div>
         ${(p.pairImages || []).length ? `<div class="pair">${p.pairImages.map(s => `<figure><img src="${esc(s)}" alt="" loading="lazy" draggable="false"></figure>`).join("")}</div>` : ""}
         ${p.process ? `<section class="proc"><div class="sec-head"><h2>Workflow</h2><span class="num">${p.process.length} steps</span></div><ol>${p.process.map((s, k) => `<li><span class="n">${String(k + 1).padStart(2, "0")}</span><div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.prompt ? `<div class="prompt"><span>Prompt</span>${esc(s.prompt)}</div>` : ""}${s.img ? `<img loading="lazy" src="${esc(s.img)}" alt="${esc(s.t)}" onerror="this.remove()">` : ""}${(s.imgs || []).length ? `<div class="thumbs">${s.imgs.map(u => `<img loading="lazy" draggable="false" src="${esc(u)}" alt="${esc(s.t)}" onerror="this.remove()">`).join("")}</div>` : ""}</div></li>`).join("")}</ol></section>` : ""}
@@ -126,26 +127,29 @@
       new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); } else v.pause(); }), { root: s, threshold: 0.35 }).observe(v);
     });
     const gal = $("#gal");
-    (p.videos || (p.video ? [p.video] : [])).forEach((src, k) => {      // own minimal player: play/pause, seek bar, sound — no time, no fullscreen, no download button
-      const f = el("figure", "vid " + (p.compact && k ? "half" : "wide")), v = el("video");
-      v.playsInline = true; v.preload = "metadata"; v.disablePictureInPicture = true; v.setAttribute("controlsList", "nodownload nofullscreen noremoteplayback");
-      v.src = src + "#t=0.1"; v.onerror = () => f.remove(); if (!k && p.cover) v.poster = p.cover;   // no black frame before play
+    const player = (src, cls, poster) => {      // own minimal player: play/pause, seek bar, sound — no time, no fullscreen, no download button
+      const f = el("figure", "vid " + cls), v = el("video");
+      v.playsInline = true; v.preload = poster ? "none" : "metadata"; v.disablePictureInPicture = true; v.setAttribute("controlsList", "nodownload nofullscreen noremoteplayback");
+      v.src = poster ? src : src + "#t=0.1"; v.onerror = () => f.remove(); if (poster) v.poster = poster;   // no black frame before play
       const play = el("button", "vplay"), bar = el("div", "vbar"), fill = el("i"), snd = el("button", "vsnd", "Sound on");
       play.setAttribute("aria-label", "Play / pause"); bar.append(fill);
-      const toggle = () => { if (v.paused) { document.querySelectorAll("#gal video").forEach(o => o !== v && o.pause()); v.play(); } else v.pause(); };
+      const toggle = () => { if (v.paused) { s.querySelectorAll("video").forEach(o => o !== v && o.pause()); v.play(); } else v.pause(); };
       v.onclick = play.onclick = toggle;
       v.onplay = () => f.classList.add("on"); v.onpause = v.onended = () => f.classList.remove("on");
       v.ontimeupdate = () => (fill.style.width = (v.currentTime / (v.duration || 1)) * 100 + "%");
       bar.onclick = e => { const r = bar.getBoundingClientRect(); v.currentTime = ((e.clientX - r.left) / r.width) * (v.duration || 0); };
       snd.onclick = () => { v.muted = !v.muted; snd.textContent = v.muted ? "Sound off" : "Sound on"; };
-      f.append(v, play, bar, snd); gal.append(f);
-    });
+      f.append(v, play, bar); if (cls !== "reel") f.append(snd); return f;
+    };
+    (p.videos || (p.video ? [p.video] : [])).forEach((src, k) => gal.append(player(src, p.compact && k ? "half" : "wide", !k && p.cover ? p.cover : "")));
+    (p.reels || []).forEach(src => $("#reels").append(player(src, "reel", src.replace(/\.mp4$/i, ".jpg"))));
     (p.images || []).forEach((src, k) => {
-      const f = el("figure", p.tallImages ? "tall" : p.compact ? "tile" : "");
+      const sm = (p.smallImages || []).includes(src);
+      const f = el("figure", p.tallImages ? "tall" : p.compact ? "tile" : sm ? "sm" : "");
       const im = new Image(); im.alt = `${p.title} — image ${k + 1}`; im.draggable = false; im.onerror = () => f.remove();
-      im.onload = () => { if (p.tallImages) return; if (im.naturalHeight > im.naturalWidth * 2.5) { f.classList.remove("tile"); f.classList.add("long"); } else if (!p.compact && im.naturalWidth > im.naturalHeight * 1.15) f.classList.add("wide"); };   // landscape fills the row, portrait sits two-up
+      im.onload = () => { if (p.tallImages) return; if (im.naturalHeight > im.naturalWidth * 2.5) { f.classList.remove("tile"); f.classList.add("long"); } else if (!p.compact && !sm && im.naturalWidth > im.naturalHeight * 1.15) f.classList.add("wide"); };   // landscape fills the row, portrait sits two-up
       im.src = src;
-      if (p.compact) f.onclick = () => { if (!f.classList.contains("tile")) return; const z = el("div", "zoom"), zi = new Image(); zi.src = src; zi.draggable = false; z.append(zi); z.onclick = () => z.remove(); s.append(z); };
+      if (p.compact || sm) f.onclick = () => { if (!f.classList.contains("tile") && !sm) return; const z = el("div", "zoom"), zi = new Image(); zi.src = src; zi.draggable = false; z.append(zi); z.onclick = () => z.remove(); s.append(z); };
       f.append(im); gal.append(f);
     });
     if (!(p.videos || []).length && !p.video && !(p.images || []).length) gal.append(el("div", "soon", "Images coming soon"));

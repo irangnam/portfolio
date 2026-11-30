@@ -439,11 +439,11 @@ window.PROJECTS = [
     "images": [
       "assets/projects/windmills/1-2.png",
       "assets/projects/windmills/3-_1.png",
+      "assets/projects/windmills/1-3.png",
       "assets/projects/windmills/01.jpg",
       "assets/projects/windmills/02.jpg",
-      "assets/projects/windmills/1-3.png",
-      "assets/projects/windmills/2026-11-16-7-39-24.png",
       "assets/projects/windmills/Kusf-3.png",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
       "assets/projects/windmills/sns-posters.jpg",
       "assets/projects/windmills/sns-booth.jpg"
     ],
@@ -453,6 +453,19 @@ window.PROJECTS = [
         "label": "윈드밀스 인스타그램",
         "url": "https://www.instagram.com/kmu_windmills/"
       }
+    ],
+    "reels": [
+      "assets/projects/windmills/reel-aubl.mp4",
+      "assets/projects/windmills/reel-homerun-1.mp4",
+      "assets/projects/windmills/reel-homerun-2.mp4",
+      "assets/projects/windmills/reel-mvp.mp4",
+      "assets/projects/windmills/reel-5.mp4"
+    ],
+    "smallImages": [
+      "assets/projects/windmills/01.jpg",
+      "assets/projects/windmills/02.jpg",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/Kusf-3.png"
     ]
   },
   {
