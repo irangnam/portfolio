@@ -10,7 +10,7 @@ window.PROJECTS = [
     ],
     "role": "2인 공동 작업 (조유빈, 남이랑) · 캐릭터 콘셉트, 도시 배경 제작(Blender), 셰이딩, 영상 제작, 배경음악·사운드 기획까지 전 과정을 함께 진행",
     "tools": "VARCO 3D, VARCO Sound, Higgsfield, Photoshop, Blender, Premiere Pro",
-    "desc": "NC와 함께하는 AI 영상 제작 프로젝트.\n3D 모델 생성 툴인 VARCO 3D를 활용한 작업물로, NC AI 본사 미디어월에 게시되었다. 완성작은 지스타(G-STAR) 2026 NC AI B2B 부스에서 상영되었습니다.",
+    "desc": "NC와 함께하는 AI 영상 제작 프로젝트.\n3D 모델 생성 툴인 VARCO 3D를 활용한 작업물로, NC AI 본사 미디어월에 게시되었다.\n지스타(G-STAR) 2026 NC AI B2B 부스에서도 상영되었다.",
     "cover": "assets/projects/animation-02/cover.jpg",
     "videos": [
       "assets/projects/animation-02/pepperoni-pizza.mp4",
