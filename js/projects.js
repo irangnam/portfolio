@@ -152,15 +152,15 @@ window.PROJECTS = [
   },
   {
     "slug": "windmills",
-    "title": "WINDMILLS SNS",
-    "sub": "Contents Design",
+    "title": "WINDMILLS 브랜딩 & SNS 운영",
+    "sub": "Branding & Social Media",
     "date": "2026.03",
     "cats": [
       "Brand · Graphic"
     ],
     "role": "브랜딩 · 콘텐츠 기획 · 그래픽 · 선수 포즈 디렉팅 · 릴스 제작 (전 과정 단독 진행)",
     "cover": "assets/projects/windmills/1-4.png",
-    "desc": "2026 야구동아리 WINDMILLS의 SNS 콘텐츠 리뉴얼입니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다. 리뉴얼 이후 게시물 좋아요는 20개 안팎에서 60개 정도로 늘었고, 팔로워도 500명 미만에서 500명 이상으로 늘었습니다.",
+    "desc": "2026 야구동아리 WINDMILLS의 브랜딩과 SNS 운영을 맡았습니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다. 리뉴얼 후 게시물 평균 좋아요가 약 3배(20→60)로 늘었고, 팔로워는 500명을 넘어섰습니다.",
     "client": "국민대학교 WINDMILLS",
     "images": [
       "assets/projects/windmills/1-2.png",
