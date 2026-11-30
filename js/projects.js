@@ -597,8 +597,8 @@ window.PLAYER = {
   "name": "IRANG NAM",
   "nameKo": "남이랑",
   "klass": "DESIGNER",
-  "bio": "버추얼 아티스트의 외형과 스타일, 세계관을 디자인하고 영상과 3D로 직접 움직여 보는 디자이너 남이랑입니다.",
-  "focus": "Character & IP Design · Art Direction · Brand Graphic · AI Video · 3D",
+  "bio": "AI로 영상과 SNS 콘텐츠를 기획하고 제작하는 디자이너 남이랑입니다.",
+  "focus": "AI Video · Short-form & SNS Content · Storyboard · Brand Graphic · Character Design",
   "education": [
     "국민대학교 조형대학 AI디자인학과",
     "국민대학교 경영대학 경영학과 (복수전공)"
@@ -652,7 +652,7 @@ window.PLAYER = {
   ],
   "email": "skadlfkd0203@gmail.com",
   "instagram": "nytrcak",
-  "heroLine": "I'm [Irang Nam], a character & IP designer. I design how a virtual artist looks, dresses and lives — and bring it to life with AI video and 3D.",
-  "aboutLine": "외형과 스타일, 세계관을 정하고 [영상과 3D로 직접 움직여] 확인합니다.",
-  "bio2": "국민대학교 조형대학 AI디자인학과에서 공부하고 있습니다. 버추얼 아이돌 SEIA는 설정부터 움직이는 아바타까지 AI 에이전트와 함께 만들었고, kt wiz 파크 미디어월 영상과 NC와 함께한 AI 영상 프로젝트에 참여했습니다. 브랜드 아이덴티티와 그래픽 작업도 함께 해 왔습니다."
+  "heroLine": "I'm [Irang Nam], an AI video creator. I plan, generate and edit short-form video and social content — from storyboard to final cut.",
+  "aboutLine": "기획과 스토리보드부터 [AI 생성, 편집, 사운드까지] 직접 만듭니다.",
+  "bio2": "국민대학교 조형대학 AI디자인학과에서 공부하고 있습니다. NC AI와 함께한 AI 애니메이션, kt wiz 파크 미디어월 영상 프로젝트에 참여했고, 야구동아리 WINDMILLS의 SNS 콘텐츠와 릴스를 만들었습니다. 캐릭터 디자인과 브랜드 그래픽 작업도 함께 해 왔습니다."
 };
