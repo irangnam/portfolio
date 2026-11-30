@@ -541,7 +541,8 @@ window.PROJECTS = [
         "t": "Pattern editor",
         "d": "포장지 무늬를 바꿔 볼 수 있는 패턴 편집기를 따로 두었습니다. 편집기에서 적용한 설정이 데모에 그대로 반영됩니다."
       }
-    ]
+    ],
+    "hidden": true
   },
   {
     "slug": "open-gallery",
@@ -589,7 +590,8 @@ window.PROJECTS = [
       "assets/projects/yeogi-mr/14.jpg",
       "assets/projects/yeogi-mr/15.jpg"
     ],
-    "tools": "Figma, Blender"
+    "tools": "Figma, Blender",
+    "hidden": true
   }
 ];
 
