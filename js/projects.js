@@ -27,12 +27,7 @@ window.PROJECTS = [
       "assets/projects/animation-02/asset-shadow-crowd.jpg",
       "assets/projects/animation-02/nc-lobby.jpg",
       "assets/projects/animation-02/nc-hq-wall.jpg",
-      "assets/projects/animation-02/gstar-1.jpg",
-      "assets/projects/animation-02/gstar-2.jpg",
-      "assets/projects/animation-02/gstar-3.jpg",
-      "assets/projects/animation-02/gstar-4.jpg",
-      "assets/projects/animation-02/gstar-5.jpg",
-      "assets/projects/animation-02/gstar-6.jpg"
+      "assets/projects/animation-02/gstar-1.jpg"
     ],
     "client": "NC",
     "compact": true,
