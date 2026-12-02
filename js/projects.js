@@ -25,7 +25,14 @@ window.PROJECTS = [
       "assets/projects/animation-02/asset-tower.jpg",
       "assets/projects/animation-02/asset-building.jpg",
       "assets/projects/animation-02/asset-shadow-crowd.jpg",
-      "assets/projects/animation-02/nc-lobby.jpg"
+      "assets/projects/animation-02/nc-lobby.jpg",
+      "assets/projects/animation-02/nc-hq-wall.jpg",
+      "assets/projects/animation-02/gstar-1.jpg",
+      "assets/projects/animation-02/gstar-2.jpg",
+      "assets/projects/animation-02/gstar-3.jpg",
+      "assets/projects/animation-02/gstar-4.jpg",
+      "assets/projects/animation-02/gstar-5.jpg",
+      "assets/projects/animation-02/gstar-6.jpg"
     ],
     "client": "NC",
     "compact": true,
@@ -53,6 +60,10 @@ window.PROJECTS = [
       {
         "label": "뉴시스",
         "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260922_0003800613"
+      },
+      {
+        "label": "연합뉴스 (지스타)",
+        "url": "https://www.yna.co.kr/view/AKR20261105047300017"
       }
     ],
     "ribbon": "with NC AI",
