@@ -62,7 +62,29 @@ window.PROJECTS = [
       }
     ],
     "ribbon": "with NC AI",
-    "featured": true
+    "featured": true,
+    "process": [
+      {
+        "t": "Concept",
+        "d": "M.E.G.A 탈출로 벌어진 괴짜 과학자의 소동을 경쾌한 만화풍 영상으로 풀기로 하고, 캐릭터와 세계의 톤을 잡았습니다."
+      },
+      {
+        "t": "Storyboard",
+        "d": "장면 구성과 컷 순서를 스토리보드로 먼저 정리했습니다."
+      },
+      {
+        "t": "Workflow design",
+        "d": "캐릭터와 소품은 VARCO 3D로 3D 모델을 만들고, 도시 환경은 Blender에서 직접 모델링했습니다. 3D로 화면을 먼저 잡은 뒤 영상으로 넘기는 순서를 설계해, 컷마다 캐릭터와 배경이 달라지는 문제를 줄였습니다."
+      },
+      {
+        "t": "Generation & edit",
+        "d": "3D 장면을 바탕으로 영상을 생성하고 Premiere Pro에서 편집했습니다. 배경음악과 효과음은 VARCO Sound로 만들었습니다."
+      },
+      {
+        "t": "Release",
+        "d": "완성작은 NC AI 본사 미디어월에 게시되었고, 지스타 2026 NC AI 부스에서도 상영되었습니다."
+      }
+    ]
   },
   {
     "slug": "seia",
@@ -389,7 +411,7 @@ window.PROJECTS = [
       "AI Video"
     ],
     "client": "CARAT 《다시 쓰는 전래동화 AI 기획전》",
-    "role": "2인 팀 ‘보이드볼트’ (남이랑, 도울린)",
+    "role": "2인 팀 ‘보이드볼트’ (남이랑, 도울린) / 컨셉 기획, 스토리보드, 워크플로우 설계, 영상 생성 및 편집",
     "tools": "",
     "desc": "캐럿(CARAT)이 연 《다시 쓰는 전래동화 AI 기획전》에 팀 ‘보이드볼트’로 참여해 만든 AI 단편 영상입니다. 구미호 설화를 군대 스릴러로 바꿨습니다. 폭우가 쏟아지는 막사에서 국가 기밀 병기 ‘구미호’가 탈출하고, 함께 싸워 온 동료가 진짜 전우인지 둔갑한 구미호인지 의심하게 되는 이야기입니다.",
     "cover": "assets/projects/gumiho/cover.jpg",
@@ -412,7 +434,29 @@ window.PROJECTS = [
     "liveAuto": true,
     "planTitle": "Synopsis & Team",
     "planLabel": "보이드볼트 VoidVault",
-    "planNotes": "시놉시스 | 폭우 몰아치는 막사, 국가 기밀 병기 ‘구미호’가 탈출했다. 피 냄새가 번지며 옛 전장이 눈앞에 살아난다. 그런데… 생사를 함께한 동료가 수상하다. 그것은 전우인가, 위장한 구미호인가?\nSynopsis | Rain lashes the barracks as the top-secret weapon “Gumiho” escapes. The scent of blood drifts in, and the old battlefield flares back to life. But the comrade who shared my battles now feels… wrong. Is it a trusted soldier—or the shape-shifting Gumiho in disguise?\n남이랑 NAM IRANG | 안녕하세요! ‘경로당홍삼캔디도둑(@nytrcak)’으로 활동하는 크리에이터 남이랑입니다. 엉뚱하고 발칙한 아이디어부터 무겁고 진지한 주제까지 모두 즐기며, SNS를 실험실 삼아 뭐든지 도전하는 중입니다. 제 작품이 궁금하시다면 언제든 캐럿과 인스타그램을 방문해주세요! · Carat @oiiaii · Instagram @nytrcak\n도울린 DOULIN | 영화, 글, 이미지, 게임 등 여러 장르의 콘텐츠를 오래 즐겨 온 크리에이터. 글과 영상, 웹사이트부터 커뮤니티와 브랜드까지 기획하고 만듭니다. · Carat @by_doulin · Instagram @by_doulin"
+    "planNotes": "시놉시스 | 폭우 몰아치는 막사, 국가 기밀 병기 ‘구미호’가 탈출했다. 피 냄새가 번지며 옛 전장이 눈앞에 살아난다. 그런데… 생사를 함께한 동료가 수상하다. 그것은 전우인가, 위장한 구미호인가?\nSynopsis | Rain lashes the barracks as the top-secret weapon “Gumiho” escapes. The scent of blood drifts in, and the old battlefield flares back to life. But the comrade who shared my battles now feels… wrong. Is it a trusted soldier—or the shape-shifting Gumiho in disguise?\n남이랑 NAM IRANG | 안녕하세요! ‘경로당홍삼캔디도둑(@nytrcak)’으로 활동하는 크리에이터 남이랑입니다. 엉뚱하고 발칙한 아이디어부터 무겁고 진지한 주제까지 모두 즐기며, SNS를 실험실 삼아 뭐든지 도전하는 중입니다. 제 작품이 궁금하시다면 언제든 캐럿과 인스타그램을 방문해주세요! · Carat @oiiaii · Instagram @nytrcak\n도울린 DOULIN | 영화, 글, 이미지, 게임 등 여러 장르의 콘텐츠를 오래 즐겨 온 크리에이터. 글과 영상, 웹사이트부터 커뮤니티와 브랜드까지 기획하고 만듭니다. · Carat @by_doulin · Instagram @by_doulin",
+    "process": [
+      {
+        "t": "Concept",
+        "d": "구미호 설화를 군 막사에서 벌어지는 스릴러로 옮겼습니다. 구미호를 탈출한 국가 기밀 병기로, 둔갑을 전우에 대한 의심으로 바꿔 잡았습니다."
+      },
+      {
+        "t": "Storyboard",
+        "d": "폭우가 내리는 막사에서 의심이 커져 가는 흐름을 컷 단위로 정리했습니다."
+      },
+      {
+        "t": "Workflow design",
+        "d": "인물과 공간이 컷마다 달라지지 않도록 이미지 생성부터 영상 생성까지의 순서를 먼저 설계했습니다."
+      },
+      {
+        "t": "Generation & edit",
+        "d": "설계한 순서대로 영상을 생성하고 편집해 한 편으로 완성했습니다."
+      },
+      {
+        "t": "Release",
+        "d": "캐럿의 《다시 쓰는 전래동화 AI 기획전》 출품작으로 공개되었습니다."
+      }
+    ]
   },
   {
     "slug": "kt-wiz",
@@ -523,7 +567,8 @@ window.PROJECTS = [
       "assets/projects/scream/02.jpg",
       "assets/projects/scream/03.jpg",
       "assets/projects/scream/04.jpg"
-    ]
+    ],
+    "hidden": true
   },
   {
     "slug": "kdl",
@@ -555,7 +600,8 @@ window.PROJECTS = [
         "label": "KDL 인스타그램",
         "url": "https://www.instagram.com/kookmin_dreamleague/"
       }
-    ]
+    ],
+    "hidden": true
   },
   {
     "slug": "open-gallery",
@@ -572,7 +618,8 @@ window.PROJECTS = [
     "images": [
       "assets/projects/open-gallery/01.jpg",
       "assets/projects/open-gallery/02.jpg"
-    ]
+    ],
+    "hidden": true
   },
   {
     "slug": "bathbomb-wrap-xr",
