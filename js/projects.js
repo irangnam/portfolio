@@ -445,7 +445,29 @@ window.PROJECTS = [
         "assets/projects/goedam/st-reservoir.webp",
         "assets/projects/goedam/st-house.webp"
       ],
-      "mouse": "assets/projects/goedam/mouse.webp"
+      "mice": [
+        "assets/projects/goedam/mouse4.webp",
+        "assets/projects/goedam/mouse.webp",
+        "assets/projects/goedam/mouse2.webp",
+        "assets/projects/goedam/mouse3.webp"
+      ],
+      "eggs": [
+        [
+          "#gal",
+          "assets/projects/goedam/mouse5.webp",
+          "bottom:calc(100% - 3px);right:9%;width:58px;--r:0deg;--dx:0;--dy:-110px"
+        ],
+        [
+          ".proc .sec-head",
+          "assets/projects/goedam/mouse3.webp",
+          "bottom:calc(100% - 2px);right:18%;width:50px;--r:180deg;--dx:0;--dy:46px"
+        ],
+        [
+          ".next",
+          "assets/projects/goedam/mouse2.webp",
+          "bottom:-6px;left:34%;width:54px;--r:-72deg;--sx:-1;--dx:60vw;--dy:0"
+        ]
+      ]
     }
   },
   {
