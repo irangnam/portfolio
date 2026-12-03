@@ -446,10 +446,10 @@ window.PROJECTS = [
         "assets/projects/goedam/st-house.webp"
       ],
       "mice": [
-        "assets/projects/goedam/m-run.webp",
         "assets/projects/goedam/mouse.webp",
-        "assets/projects/goedam/m-stand.webp",
-        "assets/projects/goedam/m-peek.webp"
+        "assets/projects/goedam/mouse.webp",
+        "assets/projects/goedam/mouse.webp",
+        "assets/projects/goedam/mouse.webp"
       ],
       "stage": {
         "tile": "assets/projects/goedam/tile.jpg",
@@ -483,24 +483,7 @@ window.PROJECTS = [
             0.61
           ]
         ]
-      },
-      "eggs": [
-        [
-          "#gal",
-          "assets/projects/goedam/m-peek.webp",
-          "bottom:calc(100% - 4px);right:max(6%, calc(50% - 330px));width:60px;--dx:0;--dy:34px"
-        ],
-        [
-          ".proc .sec-head",
-          "assets/projects/goedam/m-run.webp",
-          "bottom:calc(100% - 7px);right:18%;width:86px;--dx:-70vw;--dy:0"
-        ],
-        [
-          ".next",
-          "assets/projects/goedam/m-stand.webp",
-          "bottom:-4px;left:34%;width:44px;--sx:-1;--dx:60vw;--dy:0"
-        ]
-      ]
+      }
     }
   },
   {
