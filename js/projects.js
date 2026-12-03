@@ -366,9 +366,7 @@ window.PROJECTS = [
       "assets/projects/kdl/03.jpg",
       "assets/projects/kdl/image.png",
       "assets/projects/kdl/2.png",
-      "assets/projects/kdl/image-2.png",
-      "assets/projects/kdl/tape1.jpg",
-      "assets/projects/kdl/tape2.jpg"
+      "assets/projects/kdl/image-2.png"
     ],
     "live": "",
     "links": [
@@ -376,6 +374,10 @@ window.PROJECTS = [
         "label": "KDL 인스타그램",
         "url": "https://www.instagram.com/kookmin_dreamleague/"
       }
+    ],
+    "pairImages": [
+      "assets/projects/kdl/tape1r.jpg",
+      "assets/projects/kdl/tape2.jpg"
     ]
   },
   {
