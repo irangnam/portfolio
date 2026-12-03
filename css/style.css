@@ -239,3 +239,10 @@ video::-webkit-media-controls{display:none!important}
 .reels+.gal{margin-top:clamp(10px,1.4vw,20px)}
 @media(max-width:820px){.reels{grid-template-columns:repeat(3,1fr)}.gal figure.sm{grid-column:span 2}}
 @media(max-width:520px){.reels{grid-template-columns:repeat(2,1fr)}.gal figure.sm{grid-column:span 3}}
+.fslider{position:relative;overflow:hidden;border-radius:var(--r);margin-bottom:clamp(28px,3.4vw,52px);box-shadow:0 14px 60px -22px rgba(255,77,157,.22)}
+.ftrack{display:flex;transition:transform .9s cubic-bezier(.65,0,.2,1)}
+.ftrack .feature{flex:0 0 100%;margin-bottom:0;box-shadow:none}
+.fdots{position:absolute;left:0;right:0;bottom:12px;z-index:4;display:flex;justify-content:center;gap:8px;pointer-events:none}
+.fdots button{pointer-events:auto;width:22px;height:4px;border-radius:2px;border:0;padding:0;background:rgba(255,255,255,.3);cursor:pointer;transition:background .3s,width .3s}
+.fdots button.on{background:var(--pink);width:34px}
+@media (prefers-reduced-motion:reduce){.ftrack{transition:none}}

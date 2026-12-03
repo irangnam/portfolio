@@ -44,21 +44,37 @@
     bar.innerHTML = `<b>${esc(s.text)}</b>${s.btn ? `<span>${esc(s.btn)}</span>` : ""}`;
     document.body.classList.add("has-strip"); document.querySelector(".nav").after(bar);
   })();
-  function renderFeature() {                             // one project marked featured:true gets a wide banner above the grid
-    const p = P.find(q => q.featured), box = $("#feature"); box.innerHTML = "";
-    if (!p) return;
-    box.append(el("div", "sec-head", `<h2>${p.live ? "Try it live" : "Latest"}</h2>`));   // same header style as "Selected work"
-    const a = el("a", "feature rv"); a.href = "#/work/" + p.slug;
-    const src = p.banner || p.cover;
-    if (src) {
-      const im = new Image(); im.alt = ""; im.draggable = false; im.onerror = () => im.remove(); im.src = src; a.append(im);
-      a.onmousemove = e => { const r = a.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; im.style.transform = `scale(1.035) translate(${(-x * 0.9).toFixed(2)}%,${(-y * 0.9).toFixed(2)}%)`; };
-      a.onmouseleave = () => (im.style.transform = "");
-    }
-    a.append(el("i", "sheen"));
-    a.append(el("div", "ft", `<h3>${esc(p.title)}</h3><p>${esc(p.sub || "")}</p><span class="more">View project →</span>`),
-      el("span", "fd", `${esc(p.cats.join(" · "))}<br>${esc(p.date)}`));
-    box.append(a);
+  let featTimer = 0;
+  function renderFeature() {                             // projects marked featured:true share one wide banner above the grid and slide in turn
+    const fs = P.filter(q => q.featured), box = $("#feature"); box.innerHTML = ""; clearInterval(featTimer);
+    if (!fs.length) return;
+    const head = el("div", "sec-head", "<h2></h2>"), h2 = head.querySelector("h2");   // same header style as "Selected work"
+    const wrap = el("div", "fslider rv"), track = el("div", "ftrack"), dots = el("div", "fdots");
+    fs.forEach((p, k) => {
+      const a = el("a", "feature"); a.href = "#/work/" + p.slug;
+      const src = p.banner || p.cover;
+      if (src) {
+        const im = new Image(); im.alt = ""; im.draggable = false; im.onerror = () => im.remove(); im.src = src; a.append(im);
+        a.onmousemove = e => { const r = a.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5; im.style.transform = `scale(1.035) translate(${(-x * 0.9).toFixed(2)}%,${(-y * 0.9).toFixed(2)}%)`; };
+        a.onmouseleave = () => (im.style.transform = "");
+      }
+      a.append(el("i", "sheen"));
+      a.append(el("div", "ft", `<h3>${esc(p.title)}</h3><p>${esc(p.sub || "")}</p><span class="more">View project →</span>`),
+        el("span", "fd", `${esc(p.cats.join(" · "))}<br>${esc(p.date)}`));
+      track.append(a);
+      const d = el("button"); d.setAttribute("aria-label", "Show " + p.title); d.onclick = () => { go(k); start(); }; dots.append(d);
+    });
+    let cur = 0;
+    const go = k => {
+      cur = (k + fs.length) % fs.length; track.style.transform = `translateX(${-cur * 100}%)`;
+      h2.textContent = fs[cur].live ? "Try it live" : "Latest";
+      [...dots.children].forEach((d, n) => d.classList.toggle("on", n === cur));
+      [...track.children].forEach((s, n) => { s.tabIndex = n === cur ? 0 : -1; s.setAttribute("aria-hidden", n !== cur); });
+    };
+    const start = () => { clearInterval(featTimer); if (fs.length > 1 && !matchMedia("(prefers-reduced-motion:reduce)").matches) featTimer = setInterval(() => go(cur + 1), 5500); };
+    wrap.onmouseenter = () => clearInterval(featTimer); wrap.onmouseleave = start;
+    wrap.append(track); if (fs.length > 1) wrap.append(dots);
+    box.append(head, wrap); go(0); start();
   }
   function renderWork() {
     const f = $("#filters"); f.innerHTML = "";

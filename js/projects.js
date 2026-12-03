@@ -209,7 +209,8 @@ window.PROJECTS = [
         "url": "https://www.yna.co.kr/view/AKR20261105047300017"
       }
     ],
-    "ribbon": "with NC AI"
+    "ribbon": "with NC AI",
+    "featured": true
   },
   {
     "slug": "jamong",
