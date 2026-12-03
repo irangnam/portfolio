@@ -283,7 +283,7 @@ window.PROJECTS = [
     "client": "KMU–SIT gPBL 워크숍 (일본 아타미, 도쿄 / 1주)",
     "role": "기획(아이데이션, 에스노그라피), UX/UI(Shoji Harada와 공동), 한일 팀 커뮤니케이션",
     "tools": "Figma",
-    "desc": "일본 아타미와 도쿄에서 일주일 동안 진행된 KMU–SIT gPBL 워크숍의 팀 프로젝트입니다. 주제는 ‘불편함의 가치’였습니다. 무엇이 나올지 모르는 가챠의 재미를 여행지의 식사에 옮겨, 요리 이름 대신 재료만 보고 주문하는 교토 미식 투어 서비스를 제안했습니다.\n팀원: Mizuki Hiruma, Manami Tanaka, Shoji Harada, Mitsuhiro Karita, Jeongmin Lee, Irang Nam",
+    "desc": "일본 아타미와 도쿄에서 일주일 동안 진행된 KMU–SIT gPBL 워크숍의 팀 프로젝트입니다. 주제는 ‘불편함의 가치’였습니다. 무엇이 나올지 모르는 가챠의 재미를 여행지의 식사에 옮겨, 요리 이름 대신 재료만 보고 주문하는 교토 미식 투어 서비스를 제안했습니다.",
     "cover": "assets/projects/tastory/cover.jpg",
     "images": [
       "assets/projects/tastory/app-flow.jpg",
@@ -317,7 +317,8 @@ window.PROJECTS = [
         "t": "Communication",
         "d": "팀에서 일본어로 소통할 수 있는 한국 학생이 저뿐이어서, 회의 진행과 한일 팀원 사이의 의견 조율을 맡았습니다."
       }
-    ]
+    ],
+    "team": "Mizuki Hiruma, Manami Tanaka, Shoji Harada, Mitsuhiro Karita, Jeongmin Lee, Irang Nam"
   },
   {
     "slug": "goedam",
