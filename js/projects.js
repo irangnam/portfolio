@@ -400,6 +400,8 @@ window.PROJECTS = [
     "banner": "assets/projects/goedam/poster.jpg",
     "narrow": true,
     "pairImages": [
+      "assets/projects/goedam/sketch-title.jpg",
+      "assets/projects/goedam/sketch-mouse.jpg",
       "assets/projects/goedam/source1.jpg",
       "assets/projects/goedam/source2.jpg"
     ]
