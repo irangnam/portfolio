@@ -446,26 +446,59 @@ window.PROJECTS = [
         "assets/projects/goedam/st-house.webp"
       ],
       "mice": [
-        "assets/projects/goedam/mouse4.webp",
+        "assets/projects/goedam/m-run.webp",
         "assets/projects/goedam/mouse.webp",
-        "assets/projects/goedam/mouse2.webp",
-        "assets/projects/goedam/mouse3.webp"
+        "assets/projects/goedam/m-stand.webp",
+        "assets/projects/goedam/m-peek.webp"
       ],
+      "stage": {
+        "tile": "assets/projects/goedam/tile.jpg",
+        "letters": [
+          [
+            "assets/projects/goedam/t-goe.webp",
+            -0.0045,
+            0,
+            0.2312,
+            0.66
+          ],
+          [
+            "assets/projects/goedam/t-dam.webp",
+            0.262,
+            0.0964,
+            0.2477,
+            0.6
+          ],
+          [
+            "assets/projects/goedam/t-geuk.webp",
+            0.503,
+            0.0813,
+            0.2154,
+            0.81
+          ],
+          [
+            "assets/projects/goedam/t-jang.webp",
+            0.7297,
+            0.0128,
+            0.2748,
+            0.61
+          ]
+        ]
+      },
       "eggs": [
         [
           "#gal",
-          "assets/projects/goedam/mouse5.webp",
-          "bottom:calc(100% - 3px);right:9%;width:58px;--r:0deg;--dx:0;--dy:-110px"
+          "assets/projects/goedam/m-peek.webp",
+          "bottom:calc(100% - 4px);right:max(6%, calc(50% - 330px));width:60px;--dx:0;--dy:34px"
         ],
         [
           ".proc .sec-head",
-          "assets/projects/goedam/mouse3.webp",
-          "bottom:calc(100% - 2px);right:18%;width:50px;--r:180deg;--dx:0;--dy:46px"
+          "assets/projects/goedam/m-run.webp",
+          "bottom:calc(100% - 7px);right:18%;width:86px;--dx:-70vw;--dy:0"
         ],
         [
           ".next",
-          "assets/projects/goedam/mouse2.webp",
-          "bottom:-6px;left:34%;width:54px;--r:-72deg;--sx:-1;--dx:60vw;--dy:0"
+          "assets/projects/goedam/m-stand.webp",
+          "bottom:-4px;left:34%;width:44px;--sx:-1;--dx:60vw;--dy:0"
         ]
       ]
     }

@@ -114,7 +114,7 @@
           <p class="desc">${esc(p.desc)}</p>
           <dl class="kv"><dt>Date</dt><dd>${esc(p.date)}</dd><dt>Field</dt><dd class="chips">${p.cats.map(c => `<span class="chip">${esc(c)}</span>`).join("")}</dd>${p.client ? `<dt>Client</dt><dd>${esc(p.client)}</dd>` : ""}${p.team ? `<dt>Team</dt><dd>${esc(p.team)}</dd>` : ""}${p.role ? `<dt>Role</dt><dd>${esc(p.role)}</dd>` : ""}${p.tools ? `<dt>Tools</dt><dd>${esc(p.tools)}</dd>` : ""}${press(p)}</dl>
         </div>
-        ${p.fan && (p.fan.cards || []).length ? `<div class="fan-wrap"><button class="fan" aria-expanded="false" aria-label="카드 펼치기">${(p.fan.mice || []).map((m, k) => `<img class="fm fm${k}" src="${esc(m)}" alt="" draggable="false">`).join("")}${p.fan.cards.map((c, i) => `<span class="fc" style="--i:${i};--n:${p.fan.cards.length}"><img src="${esc(c)}" alt="" draggable="false"></span>`).join("")}${p.fan.hand ? `<img class="fh" src="${esc(p.fan.hand)}" alt="" draggable="false">` : ""}</button><p class="fan-hint">카드를 눌러 펼쳐 보세요</p></div>` : ""}
+        ${p.fan && (p.fan.cards || []).length ? `<div class="fan-wrap${p.fan.stage ? " staged" : ""}">${p.fan.stage ? `<div class="marq" aria-hidden="true"><div class="marq-in">${(p.fan.stage.letters || []).map(([src, x, y, w, sx], k) => `<span class="ml" style="--k:${k};--x:${x};--y:${y};--lw:${w};--sx:${sx * 100}%"><img src="${esc(src)}" alt="" draggable="false"></span>`).join("")}</div></div>` : ""}<button class="fan" aria-expanded="false" aria-label="카드 펼치기">${p.fan.stage ? `<i class="spot"></i>` : ""}${(p.fan.mice || []).map((m, k) => `<img class="fm fm${k}" src="${esc(m)}" alt="" draggable="false">`).join("")}${p.fan.cards.map((c, i) => `<span class="fc" style="--i:${i};--n:${p.fan.cards.length}"><img src="${esc(c)}" alt="" draggable="false"></span>`).join("")}${p.fan.hand ? `<img class="fh" src="${esc(p.fan.hand)}" alt="" draggable="false">` : ""}</button><p class="fan-hint">카드를 눌러 펼쳐 보세요</p></div>` : ""}
         ${!p.fan && (p.stickers || []).length ? `<div class="stickers">${p.stickers.map(s => `<img src="${esc(s)}" alt="" loading="lazy" draggable="false">`).join("")}</div>` : ""}
         ${p.storyText || p.storyTraits ? `<section class="story"><div class="sec-head"><h2>Story</h2>${p.storyWorld ? `<span class="num">${esc(p.storyWorld)}</span>` : ""}</div>
           <div class="story-in"><div>${p.storyQuote ? `<p class="quote">${esc(p.storyQuote)}</p>` : ""}${(p.storyText || "").split(/\n+/).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join("")}</div>
@@ -131,6 +131,13 @@
         <div class="next"><span>Next project</span><a href="#/work/${nx.slug}">${esc(nx.title)} →</a></div>
       </div>`;
     s.querySelectorAll(".thumbs img").forEach(t => (t.onclick = () => { const z = el("div", "zoom"), zi = new Image(); zi.src = t.src; zi.draggable = false; z.append(zi); z.onclick = () => z.remove(); s.append(z); }));
+    const tile = p.fan && p.fan.stage && p.fan.stage.tile;          // a project can tint its own page with a faint repeat of its poster
+    s.classList.toggle("themed", !!tile); tile ? s.style.setProperty("--tile", `url("${new URL(tile, document.baseURI).href}")`) : s.style.removeProperty("--tile");
+    s.querySelectorAll(".fan-wrap.staged").forEach(w => {            // title letters drop on their strings, then the spotlight snaps on
+      if (!("IntersectionObserver" in window)) return w.classList.add("play");
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { w.classList.add("play"); io.disconnect(); } }), { root: s, threshold: .35 });
+      io.observe(w);
+    });
     s.querySelectorAll(".fan").forEach(f => (f.onclick = () => { const o = f.classList.toggle("open"); f.setAttribute("aria-expanded", o); f.parentNode.classList.toggle("open", o); }));
     (p.fan && p.fan.eggs || []).forEach(([sel, src, css]) => {     // a few paper mice stuck around the page; they run off when touched
       const host = s.querySelector(sel); if (!host) return;
