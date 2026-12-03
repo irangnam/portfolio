@@ -444,7 +444,8 @@ window.PROJECTS = [
         "assets/projects/goedam/st-brewery.webp",
         "assets/projects/goedam/st-reservoir.webp",
         "assets/projects/goedam/st-house.webp"
-      ]
+      ],
+      "mouse": "assets/projects/goedam/mouse.webp"
     }
   },
   {
