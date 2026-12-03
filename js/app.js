@@ -182,6 +182,7 @@
     };
     (p.videos || (p.video ? [p.video] : [])).forEach((src, k) => gal.append(player(src, p.compact && k ? "half" : "wide", !k && p.cover ? p.cover : "")));
     (p.reels || []).forEach(src => $("#reels").append(player(src, "reel", src.replace(/\.mp4$/i, ".jpg"))));
+    let smrow = null;          // small tiles share one full-width row, so they line up with the rows above and below
     (p.images || []).forEach((src, k) => {
       const sm = (p.smallImages || []).includes(src);
       const f = el("figure", p.tallImages ? "tall" : p.compact ? "tile" : sm ? "sm" : "");
@@ -189,7 +190,8 @@
       im.onload = () => { if (p.tallImages) return; if (im.naturalHeight > im.naturalWidth * 2.5) { f.classList.remove("tile"); f.classList.add("long"); } else if (!p.compact && !sm && im.naturalWidth > im.naturalHeight * 1.15) f.classList.add("wide"); };   // landscape fills the row, portrait sits two-up
       im.src = src;
       if (p.compact || sm) f.onclick = () => { if (!f.classList.contains("tile") && !sm) return; const z = el("div", "zoom"), zi = new Image(); zi.src = src; zi.draggable = false; z.append(zi); z.onclick = () => z.remove(); s.append(z); };
-      f.append(im); gal.append(f);
+      f.append(im);
+      if (sm) { if (!smrow) { smrow = el("div", "smrow"); gal.append(smrow); } smrow.append(f); smrow.style.setProperty("--n", smrow.children.length); } else gal.append(f);
     });
     if (!(p.videos || []).length && !p.video && !(p.images || []).length) gal.append(el("div", "soon", "Images coming soon"));
     s.hidden = false; s.scrollTop = 0; document.body.style.overflow = "hidden";
