@@ -114,7 +114,8 @@
           <p class="desc">${esc(p.desc)}</p>
           <dl class="kv"><dt>Date</dt><dd>${esc(p.date)}</dd><dt>Field</dt><dd class="chips">${p.cats.map(c => `<span class="chip">${esc(c)}</span>`).join("")}</dd>${p.client ? `<dt>Client</dt><dd>${esc(p.client)}</dd>` : ""}${p.team ? `<dt>Team</dt><dd>${esc(p.team)}</dd>` : ""}${p.role ? `<dt>Role</dt><dd>${esc(p.role)}</dd>` : ""}${p.tools ? `<dt>Tools</dt><dd>${esc(p.tools)}</dd>` : ""}${press(p)}</dl>
         </div>
-        ${(p.stickers || []).length ? `<div class="stickers">${p.stickers.map(s => `<img src="${esc(s)}" alt="" loading="lazy" draggable="false">`).join("")}</div>` : ""}
+        ${p.fan && (p.fan.cards || []).length ? `<div class="fan-wrap"><button class="fan" aria-expanded="false" aria-label="카드 펼치기">${p.fan.cards.map((c, i) => `<img class="fc" style="--i:${i};--n:${p.fan.cards.length}" src="${esc(c)}" alt="" draggable="false">`).join("")}${p.fan.hand ? `<img class="fh" src="${esc(p.fan.hand)}" alt="" draggable="false">` : ""}</button><p class="fan-hint">카드를 눌러 펼쳐 보세요</p></div>` : ""}
+        ${!p.fan && (p.stickers || []).length ? `<div class="stickers">${p.stickers.map(s => `<img src="${esc(s)}" alt="" loading="lazy" draggable="false">`).join("")}</div>` : ""}
         ${p.storyText || p.storyTraits ? `<section class="story"><div class="sec-head"><h2>Story</h2>${p.storyWorld ? `<span class="num">${esc(p.storyWorld)}</span>` : ""}</div>
           <div class="story-in"><div>${p.storyQuote ? `<p class="quote">${esc(p.storyQuote)}</p>` : ""}${(p.storyText || "").split(/\n+/).filter(Boolean).map(t => `<p>${esc(t)}</p>`).join("")}</div>
           <dl class="kv">${(p.storyTraits || "").split(/\n+/).map(l => l.split("|")).filter(x => x.length > 1).map(x => `<dt>${esc(x[0].trim())}</dt><dd>${esc(x.slice(1).join("|").trim())}</dd>`).join("")}</dl></div></section>` : ""}
@@ -130,6 +131,7 @@
         <div class="next"><span>Next project</span><a href="#/work/${nx.slug}">${esc(nx.title)} →</a></div>
       </div>`;
     s.querySelectorAll(".thumbs img").forEach(t => (t.onclick = () => { const z = el("div", "zoom"), zi = new Image(); zi.src = t.src; zi.draggable = false; z.append(zi); z.onclick = () => z.remove(); s.append(z); }));
+    s.querySelectorAll(".fan").forEach(f => (f.onclick = () => { const o = f.classList.toggle("open"); f.setAttribute("aria-expanded", o); f.parentNode.classList.toggle("open", o); }));
     s.querySelectorAll(".embed").forEach(box => {
       const start = () => {
         const f = el("iframe"); f.src = box.dataset.src; f.allow = (box.dataset.allow ? box.dataset.allow + "; " : "") + "xr-spatial-tracking; fullscreen; gamepad"; f.allowFullscreen = true; f.title = "Live demo";

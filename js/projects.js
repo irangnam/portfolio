@@ -308,9 +308,9 @@ window.PROJECTS = [
     "cats": [
       "Brand · Graphic"
     ],
-    "role": "브랜딩 · 콘텐츠 기획 · 그래픽 · 선수 포즈 디렉팅 · 릴스 제작 (전 과정 단독 진행)",
+    "role": "브랜딩, 콘텐츠 기획, 프로필 사진 촬영, 그래픽, 릴스 제작 (전 과정 단독 진행)",
     "cover": "assets/projects/windmills/1-4.png",
-    "desc": "2026 야구동아리 WINDMILLS의 브랜딩과 SNS 운영을 맡았습니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다. 리뉴얼 후 게시물 평균 좋아요가 약 3배(20→60)로 늘었고, 팔로워는 500명을 넘어섰습니다.",
+    "desc": "2026 야구동아리 WINDMILLS의 브랜딩과 SNS 운영을 맡았습니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 프로필 사진 촬영부터 카드뉴스, 릴스 제작까지 직접 진행했습니다. 리뉴얼 후 게시물 반응은 약 3배로 늘었고 팔로워는 500명을 넘었습니다.",
     "client": "국민대학교 WINDMILLS",
     "images": [
       "assets/projects/windmills/1-2.png",
@@ -344,6 +344,38 @@ window.PROJECTS = [
       "assets/projects/windmills/2026-11-16-7-39-24.png",
       "assets/projects/windmills/Kusf-3.png",
       "assets/projects/windmills/childrens-day-1.jpg"
+    ]
+  },
+  {
+    "slug": "kdl",
+    "title": "Kookmin Dream League",
+    "sub": "KDL 2026 Season Promotion",
+    "date": "2026.04",
+    "cats": [
+      "Brand · Graphic"
+    ],
+    "role": "Visual design · Hand-drawn typography · Promotion",
+    "cover": "assets/projects/kdl/cover.jpg",
+    "desc": "제1회 국민대배 대학드림리그 KDL의 2026시즌 비주얼 디자인과 홍보입니다. 야구를 막 시작한 신입들이 주전으로 뛰는 리그라서, 서투름과 열정, 패기를 숨기지 않고 앞세우면서도 한눈에 들어오도록 브랜딩했습니다. 메인 포스터의 글씨는 손으로 직접 그린 타이포그래피입니다.",
+    "client": "국민대학교 WINDMILLS",
+    "images": [
+      "assets/projects/kdl/01.jpg",
+      "assets/projects/kdl/02.jpg",
+      "assets/projects/kdl/29.png",
+      "assets/projects/kdl/image-3.png",
+      "assets/projects/kdl/03.jpg",
+      "assets/projects/kdl/image.png",
+      "assets/projects/kdl/2.png",
+      "assets/projects/kdl/image-2.png",
+      "assets/projects/kdl/tape1.jpg",
+      "assets/projects/kdl/tape2.jpg"
+    ],
+    "live": "",
+    "links": [
+      {
+        "label": "KDL 인스타그램",
+        "url": "https://www.instagram.com/kookmin_dreamleague/"
+      }
     ]
   },
   {
@@ -404,7 +436,16 @@ window.PROJECTS = [
       "assets/projects/goedam/sketch-mouse.jpg",
       "assets/projects/goedam/source1.jpg",
       "assets/projects/goedam/source2.jpg"
-    ]
+    ],
+    "fan": {
+      "hand": "assets/projects/goedam/hand.webp",
+      "cards": [
+        "assets/projects/goedam/st-traveler.webp",
+        "assets/projects/goedam/st-brewery.webp",
+        "assets/projects/goedam/st-reservoir.webp",
+        "assets/projects/goedam/st-house.webp"
+      ]
+    }
   },
   {
     "slug": "gumiho",
@@ -571,39 +612,6 @@ window.PROJECTS = [
       "assets/projects/scream/02.jpg",
       "assets/projects/scream/03.jpg",
       "assets/projects/scream/04.jpg"
-    ],
-    "hidden": true
-  },
-  {
-    "slug": "kdl",
-    "title": "Kookmin Dream League",
-    "sub": "KDL 2026 Season Promotion",
-    "date": "2026.04",
-    "cats": [
-      "Brand · Graphic"
-    ],
-    "role": "Visual design · Hand-drawn typography · Promotion",
-    "cover": "assets/projects/kdl/cover.jpg",
-    "desc": "제1회 국민대배 대학드림리그 KDL의 2026시즌 비주얼 디자인과 홍보입니다. 야구를 막 시작한 신입들이 주전으로 뛰는 리그라서, 서투름과 열정, 패기를 숨기지 않고 앞세우면서도 한눈에 들어오도록 브랜딩했습니다. 메인 포스터의 글씨는 손으로 직접 그린 타이포그래피입니다.",
-    "client": "국민대학교 WINDMILLS",
-    "images": [
-      "assets/projects/kdl/01.jpg",
-      "assets/projects/kdl/02.jpg",
-      "assets/projects/kdl/29.png",
-      "assets/projects/kdl/image-3.png",
-      "assets/projects/kdl/03.jpg",
-      "assets/projects/kdl/image.png",
-      "assets/projects/kdl/2.png",
-      "assets/projects/kdl/image-2.png",
-      "assets/projects/kdl/tape1.jpg",
-      "assets/projects/kdl/tape2.jpg"
-    ],
-    "live": "",
-    "links": [
-      {
-        "label": "KDL 인스타그램",
-        "url": "https://www.instagram.com/kookmin_dreamleague/"
-      }
     ],
     "hidden": true
   },
