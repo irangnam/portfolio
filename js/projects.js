@@ -1,6 +1,70 @@
 /* 이 파일은 편집 페이지(admin.html)가 저장합니다. 직접 고쳐도 되지만, 편집 페이지를 쓰는 편이 안전합니다. */
 window.PROJECTS = [
   {
+    "slug": "pepperoni-pizza",
+    "title": "[NC AI] Pepperoni Pizza",
+    "sub": "AI Animation Film",
+    "date": "2026.08",
+    "cats": [
+      "AI Video"
+    ],
+    "role": "2인 공동 작업 (조유빈, 남이랑) · 캐릭터 콘셉트, 도시 배경 제작(Blender), 셰이딩, 영상 제작, 배경음악·사운드 기획까지 전 과정을 함께 진행",
+    "tools": "VARCO 3D, VARCO Sound, Higgsfield, Photoshop, Blender, Premiere Pro",
+    "desc": "NC와 함께한 AI 영상 제작 프로젝트입니다.\n3D 모델 생성 툴인 VARCO 3D를 활용한 작업물로, NC AI 본사 미디어월에 게시되었습니다.\n지스타(G-STAR) 2026 NC AI B2B 부스에서도 상영되었습니다.",
+    "cover": "assets/projects/animation-02/cover.jpg",
+    "videos": [
+      "assets/projects/animation-02/pepperoni-pizza.mp4",
+      "assets/projects/animation-02/out-of-the-rubble.mp4",
+      "assets/projects/pepperoni-pizza/2-2.mp4"
+    ],
+    "images": [
+      "assets/projects/animation-02/workflow-hd.jpg",
+      "assets/projects/animation-02/asset-pizza-box.jpg",
+      "assets/projects/animation-02/asset-ruin-interior.jpg",
+      "assets/projects/animation-02/asset-ruin-house.jpg",
+      "assets/projects/animation-02/asset-tower.jpg",
+      "assets/projects/animation-02/asset-building.jpg",
+      "assets/projects/animation-02/asset-shadow-crowd.jpg",
+      "assets/projects/animation-02/nc-lobby.jpg",
+      "assets/projects/animation-02/nc-hq-wall.jpg",
+      "assets/projects/animation-02/gstar-1.jpg"
+    ],
+    "client": "NC",
+    "compact": true,
+    "links": [
+      {
+        "label": "국민대학교 뉴스플러스",
+        "url": "https://www.kookmin.ac.kr/comm/board/user/505778f2d4a04163de6ee5fee35d9bb9/view.do?dataSeq=1077059"
+      },
+      {
+        "label": "남이랑 개인 블로그",
+        "url": "https://blog.naver.com/rima_05/224410157143"
+      },
+      {
+        "label": "한겨레",
+        "url": "https://www.hani.co.kr/arti/economy/biznews/1278574.html"
+      },
+      {
+        "label": "중앙일보",
+        "url": "https://www.joongang.co.kr/article/25463602"
+      },
+      {
+        "label": "스마트경제",
+        "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=130022"
+      },
+      {
+        "label": "뉴시스",
+        "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260922_0003800613"
+      },
+      {
+        "label": "연합뉴스 (지스타)",
+        "url": "https://www.yna.co.kr/view/AKR20261105047300017"
+      }
+    ],
+    "ribbon": "with NC AI",
+    "featured": true
+  },
+  {
     "slug": "seia",
     "title": "버추얼 아바타 SEIA",
     "sub": "Original VTuber Avatar",
@@ -91,128 +155,6 @@ window.PROJECTS = [
     "featured": true
   },
   {
-    "slug": "goedam",
-    "title": "움직이는 괴담극장",
-    "sub": "군산 미스터리 투어 브랜딩 · 지도 일러스트",
-    "date": "2025",
-    "cats": [
-      "Illustration",
-      "Brand · Graphic"
-    ],
-    "role": "투어 기획 · 가이드 매뉴얼 · Branding · Hand-drawn illustration · Lettering",
-    "tools": "Procreate",
-    "desc": "군산의 밤거리를 괴담의 무대로 바꾸는 나이트 투어 ‘움직이는 괴담극장’의 브랜딩입니다. 1박 2일 여행 코스 가운데 밤 시간을 미스터리 투어로 기획했고, 귀신이나 저승사자 대신 도시 곳곳을 돌아다니는 쥐를 해설자로 세웠습니다. 타이틀 글자와 장소 카드, 투어 지도는 AI 없이 모두 손으로 그렸습니다.",
-    "cover": "assets/projects/goedam/poster.jpg",
-    "images": [
-      "assets/projects/goedam/map.jpg",
-      "assets/projects/goedam/poster.jpg",
-      "assets/projects/goedam/title.jpg"
-    ],
-    "stickers": [
-      "assets/projects/goedam/st-traveler.webp",
-      "assets/projects/goedam/st-brewery.webp",
-      "assets/projects/goedam/st-hand.webp",
-      "assets/projects/goedam/st-reservoir.webp",
-      "assets/projects/goedam/st-house.webp"
-    ],
-    "client": "국민대학교 정보디자인 수업 과제",
-    "process": [
-      {
-        "t": "Tour planning",
-        "d": "군산역 광장에서 밝게 시작해 구 백화양조, 적산가옥으로 갈수록 긴장을 높이고, 마지막 은파(미제방죽)에서 풀어 주는 저녁 7시부터 10시 반까지의 코스를 짰습니다. 두려움이 안전하게 풀릴 때 즐거움으로 바뀐다는 점을 중심에 두고, 가이드의 말투와 의성어, 손전등 연출, 안전 체크리스트까지 가이드 매뉴얼로 정리했습니다."
-      },
-      {
-        "t": "Tone & color",
-        "d": "죽을 것 같은 공포가 아니라 감당할 수 있는 공포를 기준으로 잡았습니다. 성격 키워드는 오싹한, 유쾌한, 강렬한. 슬로건은 “막이 오르면, 도시가 무대가 된다”입니다. 근대 건축과 낡은 극장을 떠올리게 하는 짙은 녹색, 붉은색, 회백색 세 가지로 색을 좁혔습니다. 분위기를 찾는 단계에서만 AI 이미지를 참고용으로 만들어 보았습니다.",
-        "img": "assets/projects/goedam/palette.jpg"
-      },
-      {
-        "t": "Narrator",
-        "d": "귀신, 유령, 저승사자는 진부하고 군산의 근대 건축과도 어울리지 않는다고 판단했습니다. 대신 도시의 음침한 곳을 은밀하게 돌아다니는 쥐를 골라, 무대 위 해설자이자 트릭스터 역할을 맡겼습니다. 낯설고 기묘하지만 어딘가 친근한 인상을 목표로 그렸습니다.",
-        "img": "assets/projects/goedam/sketch-mouse.jpg"
-      },
-      {
-        "t": "Lettering",
-        "d": "기성 한글 폰트를 비교해 보고 한글 블랙레터를 참고한 뒤, 타이틀 ‘괴담극장’은 직접 그렸습니다. 획 끝을 날카롭게 빼서 오래된 극장 간판 같은 느낌을 냈습니다.",
-        "img": "assets/projects/goedam/sketch-title.jpg"
-      },
-      {
-        "t": "Cards & map",
-        "d": "장소마다 눈과 척추뼈 장식을 두른 카드를 한 장씩 그리고, 낡은 종이 지도 위에 카드와 쪽지, 쥐를 배치해 투어 지도를 완성했습니다. 쪽지에는 각 장소에서 듣게 될 이야기의 첫 문장을 적어 궁금하게 만들었습니다."
-      }
-    ],
-    "banner": "assets/projects/goedam/poster.jpg",
-    "narrow": true,
-    "pairImages": [
-      "assets/projects/goedam/source1.jpg",
-      "assets/projects/goedam/source2.jpg"
-    ]
-  },
-  {
-    "slug": "pepperoni-pizza",
-    "title": "[NC AI] Pepperoni Pizza",
-    "sub": "AI Animation Film",
-    "date": "2026.08",
-    "cats": [
-      "AI Video"
-    ],
-    "role": "2인 공동 작업 (조유빈, 남이랑) · 캐릭터 콘셉트, 도시 배경 제작(Blender), 셰이딩, 영상 제작, 배경음악·사운드 기획까지 전 과정을 함께 진행",
-    "tools": "VARCO 3D, VARCO Sound, Higgsfield, Photoshop, Blender, Premiere Pro",
-    "desc": "NC와 함께한 AI 영상 제작 프로젝트입니다.\n3D 모델 생성 툴인 VARCO 3D를 활용한 작업물로, NC AI 본사 미디어월에 게시되었습니다.\n지스타(G-STAR) 2026 NC AI B2B 부스에서도 상영되었습니다.",
-    "cover": "assets/projects/animation-02/cover.jpg",
-    "videos": [
-      "assets/projects/animation-02/pepperoni-pizza.mp4",
-      "assets/projects/animation-02/out-of-the-rubble.mp4",
-      "assets/projects/pepperoni-pizza/2-2.mp4"
-    ],
-    "images": [
-      "assets/projects/animation-02/workflow-hd.jpg",
-      "assets/projects/animation-02/asset-pizza-box.jpg",
-      "assets/projects/animation-02/asset-ruin-interior.jpg",
-      "assets/projects/animation-02/asset-ruin-house.jpg",
-      "assets/projects/animation-02/asset-tower.jpg",
-      "assets/projects/animation-02/asset-building.jpg",
-      "assets/projects/animation-02/asset-shadow-crowd.jpg",
-      "assets/projects/animation-02/nc-lobby.jpg",
-      "assets/projects/animation-02/nc-hq-wall.jpg",
-      "assets/projects/animation-02/gstar-1.jpg"
-    ],
-    "client": "NC",
-    "compact": true,
-    "links": [
-      {
-        "label": "국민대학교 뉴스플러스",
-        "url": "https://www.kookmin.ac.kr/comm/board/user/505778f2d4a04163de6ee5fee35d9bb9/view.do?dataSeq=1077059"
-      },
-      {
-        "label": "남이랑 개인 블로그",
-        "url": "https://blog.naver.com/rima_05/224410157143"
-      },
-      {
-        "label": "한겨레",
-        "url": "https://www.hani.co.kr/arti/economy/biznews/1278574.html"
-      },
-      {
-        "label": "중앙일보",
-        "url": "https://www.joongang.co.kr/article/25463602"
-      },
-      {
-        "label": "스마트경제",
-        "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=130022"
-      },
-      {
-        "label": "뉴시스",
-        "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20260922_0003800613"
-      },
-      {
-        "label": "연합뉴스 (지스타)",
-        "url": "https://www.yna.co.kr/view/AKR20261105047300017"
-      }
-    ],
-    "ribbon": "with NC AI",
-    "featured": true
-  },
-  {
     "slug": "jamong",
     "title": "자몽 재개관&자치페스타 영상",
     "sub": "AI Character Film for a Youth Center Reopening",
@@ -285,6 +227,108 @@ window.PROJECTS = [
       }
     ],
     "ribbon": ""
+  },
+  {
+    "slug": "windmills",
+    "title": "WINDMILLS 브랜딩 & SNS 운영",
+    "sub": "Branding & Social Media",
+    "date": "2026.03",
+    "cats": [
+      "Brand · Graphic"
+    ],
+    "role": "브랜딩 · 콘텐츠 기획 · 그래픽 · 선수 포즈 디렉팅 · 릴스 제작 (전 과정 단독 진행)",
+    "cover": "assets/projects/windmills/1-4.png",
+    "desc": "2026 야구동아리 WINDMILLS의 브랜딩과 SNS 운영을 맡았습니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다. 리뉴얼 후 게시물 평균 좋아요가 약 3배(20→60)로 늘었고, 팔로워는 500명을 넘어섰습니다.",
+    "client": "국민대학교 WINDMILLS",
+    "images": [
+      "assets/projects/windmills/1-2.png",
+      "assets/projects/windmills/3-_1.png",
+      "assets/projects/windmills/1-3.png",
+      "assets/projects/windmills/01.jpg",
+      "assets/projects/windmills/02.jpg",
+      "assets/projects/windmills/Kusf-3.png",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/sns-posters.jpg",
+      "assets/projects/windmills/sns-booth.jpg"
+    ],
+    "ribbon": "",
+    "links": [
+      {
+        "label": "윈드밀스 인스타그램",
+        "url": "https://www.instagram.com/kmu_windmills/"
+      }
+    ],
+    "reels": [
+      "assets/projects/windmills/reel-aubl.mp4",
+      "assets/projects/windmills/reel-homerun-1.mp4",
+      "assets/projects/windmills/reel-homerun-2.mp4",
+      "assets/projects/windmills/reel-mvp.mp4",
+      "assets/projects/windmills/reel-5.mp4"
+    ],
+    "smallImages": [
+      "assets/projects/windmills/01.jpg",
+      "assets/projects/windmills/02.jpg",
+      "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/Kusf-3.png"
+    ]
+  },
+  {
+    "slug": "goedam",
+    "title": "움직이는 괴담극장",
+    "sub": "군산 미스터리 투어 브랜딩 · 지도 일러스트",
+    "date": "2025",
+    "cats": [
+      "Illustration",
+      "Brand · Graphic"
+    ],
+    "role": "투어 기획 · 가이드 매뉴얼 · Branding · Hand-drawn illustration · Lettering",
+    "tools": "Procreate",
+    "desc": "군산의 밤거리를 괴담의 무대로 바꾸는 나이트 투어 ‘움직이는 괴담극장’의 브랜딩입니다. 1박 2일 여행 코스 가운데 밤 시간을 미스터리 투어로 기획했고, 귀신이나 저승사자 대신 도시 곳곳을 돌아다니는 쥐를 해설자로 세웠습니다. 타이틀 글자와 장소 카드, 투어 지도는 AI 없이 모두 손으로 그렸습니다.",
+    "cover": "assets/projects/goedam/poster.jpg",
+    "images": [
+      "assets/projects/goedam/map.jpg",
+      "assets/projects/goedam/poster.jpg",
+      "assets/projects/goedam/title.jpg"
+    ],
+    "stickers": [
+      "assets/projects/goedam/st-traveler.webp",
+      "assets/projects/goedam/st-brewery.webp",
+      "assets/projects/goedam/st-hand.webp",
+      "assets/projects/goedam/st-reservoir.webp",
+      "assets/projects/goedam/st-house.webp"
+    ],
+    "client": "국민대학교 정보디자인 수업 과제",
+    "process": [
+      {
+        "t": "Tour planning",
+        "d": "군산역 광장에서 밝게 시작해 구 백화양조, 적산가옥으로 갈수록 긴장을 높이고, 마지막 은파(미제방죽)에서 풀어 주는 저녁 7시부터 10시 반까지의 코스를 짰습니다. 두려움이 안전하게 풀릴 때 즐거움으로 바뀐다는 점을 중심에 두고, 가이드의 말투와 의성어, 손전등 연출, 안전 체크리스트까지 가이드 매뉴얼로 정리했습니다."
+      },
+      {
+        "t": "Tone & color",
+        "d": "죽을 것 같은 공포가 아니라 감당할 수 있는 공포를 기준으로 잡았습니다. 성격 키워드는 오싹한, 유쾌한, 강렬한. 슬로건은 “막이 오르면, 도시가 무대가 된다”입니다. 근대 건축과 낡은 극장을 떠올리게 하는 짙은 녹색, 붉은색, 회백색 세 가지로 색을 좁혔습니다. 분위기를 찾는 단계에서만 AI 이미지를 참고용으로 만들어 보았습니다.",
+        "img": "assets/projects/goedam/palette.jpg"
+      },
+      {
+        "t": "Narrator",
+        "d": "귀신, 유령, 저승사자는 진부하고 군산의 근대 건축과도 어울리지 않는다고 판단했습니다. 대신 도시의 음침한 곳을 은밀하게 돌아다니는 쥐를 골라, 무대 위 해설자이자 트릭스터 역할을 맡겼습니다. 낯설고 기묘하지만 어딘가 친근한 인상을 목표로 그렸습니다.",
+        "img": "assets/projects/goedam/sketch-mouse.jpg"
+      },
+      {
+        "t": "Lettering",
+        "d": "기성 한글 폰트를 비교해 보고 한글 블랙레터를 참고한 뒤, 타이틀 ‘괴담극장’은 직접 그렸습니다. 획 끝을 날카롭게 빼서 오래된 극장 간판 같은 느낌을 냈습니다.",
+        "img": "assets/projects/goedam/sketch-title.jpg"
+      },
+      {
+        "t": "Cards & map",
+        "d": "장소마다 눈과 척추뼈 장식을 두른 카드를 한 장씩 그리고, 낡은 종이 지도 위에 카드와 쪽지, 쥐를 배치해 투어 지도를 완성했습니다. 쪽지에는 각 장소에서 듣게 될 이야기의 첫 문장을 적어 궁금하게 만들었습니다."
+      }
+    ],
+    "banner": "assets/projects/goedam/poster.jpg",
+    "narrow": true,
+    "pairImages": [
+      "assets/projects/goedam/source1.jpg",
+      "assets/projects/goedam/source2.jpg"
+    ]
   },
   {
     "slug": "gumiho",
@@ -410,50 +454,6 @@ window.PROJECTS = [
         "t": "Edit & loop",
         "d": "업스케일한 클립을 Premiere Pro에서 이어 붙였습니다. 용량이 커서 미리보기 재생이 되지 않아, 중간중간 저품질로 인코딩해 타이밍을 확인하며 맞췄습니다. 낮에서 밤으로 바뀌고 다시 처음 화면으로 돌아오는 약 30초 루핑 영상으로 완성했습니다."
       }
-    ]
-  },
-  {
-    "slug": "windmills",
-    "title": "WINDMILLS 브랜딩 & SNS 운영",
-    "sub": "Branding & Social Media",
-    "date": "2026.03",
-    "cats": [
-      "Brand · Graphic"
-    ],
-    "role": "브랜딩 · 콘텐츠 기획 · 그래픽 · 선수 포즈 디렉팅 · 릴스 제작 (전 과정 단독 진행)",
-    "cover": "assets/projects/windmills/1-4.png",
-    "desc": "2026 야구동아리 WINDMILLS의 브랜딩과 SNS 운영을 맡았습니다. 팀 컬러와 톤을 새로 잡고, 강하고 거친 텍스처로 ‘지지 않을 것 같은 팀’의 인상을 만들고자 했습니다. 선수 한 명 한 명의 포즈는 포지션별 특성이 드러나도록 직접 디렉팅했습니다. 리뉴얼 후 게시물 평균 좋아요가 약 3배(20→60)로 늘었고, 팔로워는 500명을 넘어섰습니다.",
-    "client": "국민대학교 WINDMILLS",
-    "images": [
-      "assets/projects/windmills/1-2.png",
-      "assets/projects/windmills/3-_1.png",
-      "assets/projects/windmills/1-3.png",
-      "assets/projects/windmills/01.jpg",
-      "assets/projects/windmills/02.jpg",
-      "assets/projects/windmills/Kusf-3.png",
-      "assets/projects/windmills/2026-11-16-7-39-24.png",
-      "assets/projects/windmills/sns-posters.jpg",
-      "assets/projects/windmills/sns-booth.jpg"
-    ],
-    "ribbon": "",
-    "links": [
-      {
-        "label": "윈드밀스 인스타그램",
-        "url": "https://www.instagram.com/kmu_windmills/"
-      }
-    ],
-    "reels": [
-      "assets/projects/windmills/reel-aubl.mp4",
-      "assets/projects/windmills/reel-homerun-1.mp4",
-      "assets/projects/windmills/reel-homerun-2.mp4",
-      "assets/projects/windmills/reel-mvp.mp4",
-      "assets/projects/windmills/reel-5.mp4"
-    ],
-    "smallImages": [
-      "assets/projects/windmills/01.jpg",
-      "assets/projects/windmills/02.jpg",
-      "assets/projects/windmills/2026-11-16-7-39-24.png",
-      "assets/projects/windmills/Kusf-3.png"
     ]
   },
   {
