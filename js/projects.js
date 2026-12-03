@@ -414,7 +414,7 @@ window.PROJECTS = [
     "role": "2인 팀 ‘보이드볼트’ (남이랑, 도울린) / 컨셉 기획, 스토리보드, 워크플로우 설계, 영상 생성 및 편집",
     "tools": "",
     "desc": "캐럿(CARAT)이 연 《다시 쓰는 전래동화 AI 기획전》에 팀 ‘보이드볼트’로 참여해 만든 AI 단편 영상입니다. 구미호 설화를 군대 스릴러로 바꿨습니다. 폭우가 쏟아지는 막사에서 국가 기밀 병기 ‘구미호’가 탈출하고, 함께 싸워 온 동료가 진짜 전우인지 둔갑한 구미호인지 의심하게 되는 이야기입니다.",
-    "cover": "assets/projects/gumiho/cover.jpg",
+    "cover": "assets/projects/gumiho/thumb.jpg",
     "images": [
       "assets/projects/gumiho/cover.jpg"
     ],
