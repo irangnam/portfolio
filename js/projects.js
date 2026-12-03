@@ -320,6 +320,7 @@ window.PROJECTS = [
       "assets/projects/windmills/02.jpg",
       "assets/projects/windmills/Kusf-3.png",
       "assets/projects/windmills/2026-11-16-7-39-24.png",
+      "assets/projects/windmills/childrens-day-1.jpg",
       "assets/projects/windmills/sns-posters.jpg",
       "assets/projects/windmills/sns-booth.jpg"
     ],
@@ -341,7 +342,8 @@ window.PROJECTS = [
       "assets/projects/windmills/01.jpg",
       "assets/projects/windmills/02.jpg",
       "assets/projects/windmills/2026-11-16-7-39-24.png",
-      "assets/projects/windmills/Kusf-3.png"
+      "assets/projects/windmills/Kusf-3.png",
+      "assets/projects/windmills/childrens-day-1.jpg"
     ]
   },
   {
