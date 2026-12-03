@@ -273,6 +273,49 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "tastory",
+    "title": "TASTORY",
+    "sub": "KMU–SIT gPBL · 여행자를 위한 음식 주문 서비스",
+    "date": "2026.02",
+    "cats": [
+      "UX · UI"
+    ],
+    "client": "KMU–SIT gPBL 워크숍 (일본 아타미 · 도쿄, 1주)",
+    "role": "기획(아이데이션, 에스노그라피) · UX/UI(일본 팀원과 공동) · 한·일 팀 커뮤니케이션",
+    "tools": "Figma",
+    "desc": "일본 아타미와 도쿄에서 일주일 동안 진행된 KMU–SIT gPBL 워크숍에서 한국 학생 2명, 일본 학생 4명이 한 팀으로 만든 여행자용 음식 주문 서비스입니다. 낯선 재료가 불안해 익숙한 음식만 고르게 되는 여행자의 문제에서 출발해, 요리 이름 대신 재료만 보고 주문하는 경험을 제안했습니다. 식사 후에는 키오스크에서 먹은 음식을 엽서로 뽑아 여행의 기록으로 남깁니다.",
+    "cover": "assets/projects/tastory/cover.jpg",
+    "images": [
+      "assets/projects/tastory/app-flow.jpg",
+      "assets/projects/tastory/panel-1.jpg",
+      "assets/projects/tastory/panel-2.jpg",
+      "assets/projects/tastory/panel-3.jpg",
+      "assets/projects/tastory/panel-4.jpg"
+    ],
+    "process": [
+      {
+        "t": "Field research",
+        "d": "여행 중 식당에 들어가 주문하고 식사를 마칠 때까지의 과정을 직접 겪고 관찰해 고객 여정 지도로 정리했습니다. 메뉴를 펼쳐 번역하고 주문하는 구간에서 불안이 가장 커진다는 점을 확인했습니다."
+      },
+      {
+        "t": "Ideation",
+        "d": "요리 이름을 읽지 못하는 불편을 없애는 대신, 무엇이 나올지 모르는 기대감으로 바꾸는 방향을 잡았습니다. 재료와 양, 맛의 세기, 가격, 만족도 순위만 보고 고르게 해 선택의 부담을 낮췄습니다."
+      },
+      {
+        "t": "UX · UI",
+        "d": "자리에서 QR을 찍고, 조건을 걸러 재료로 요리를 고르고, 주문을 마치는 흐름을 일본 팀원과 함께 설계했습니다. 식사 후 키오스크에 QR을 보여 주면 엽서가 인쇄되는 흐름까지 이어집니다."
+      },
+      {
+        "t": "Communication",
+        "d": "팀에서 일본어로 소통할 수 있는 한국 학생이 저뿐이어서, 회의 진행과 한·일 팀원 사이의 의견 조율을 맡았습니다."
+      },
+      {
+        "t": "Presentation",
+        "d": "배경, 리서치, 페르소나, 컨셉, 제품 디자인, 사용 흐름을 4쪽 패널로 정리해 발표했습니다."
+      }
+    ]
+  },
+  {
     "slug": "goedam",
     "title": "움직이는 괴담극장",
     "sub": "군산 미스터리 투어 브랜딩 · 지도 일러스트",
