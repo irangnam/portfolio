@@ -33,6 +33,10 @@ window.PROJECTS = [
     "compact": true,
     "links": [
       {
+        "label": "VARCO 블로그 (인터뷰)",
+        "url": "https://www.varco.ai/home/ko/blog/varco-kookmin-university-ai-creative-projects"
+      },
+      {
         "label": "국민대학교 뉴스플러스",
         "url": "https://www.kookmin.ac.kr/comm/board/user/505778f2d4a04163de6ee5fee35d9bb9/view.do?dataSeq=1077059"
       },
