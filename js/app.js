@@ -6,6 +6,7 @@
   const $ = (s, r = document) => r.querySelector(s);
   const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const linkify = h => h.replace(/\b(?:https?:\/\/)?(?:[a-z0-9-]+\.)+(?:app|com|kr|io|ai|net|org)(?:\/[^\s<]*)?/gi, u => `<a href="${/^https?:/i.test(u) ? u : "https://" + u}" target="_blank" rel="noopener">${u}</a>`);   // bare web addresses in a description become links
 
   /* intro + about */
   $("#bio").textContent = ME.bio;
@@ -35,7 +36,7 @@
   const cats = ["All", ...new Set(P.flatMap(p => p.cats))];
   function press(p) {                                     // related articles: open in a new tab
     const ls = (p.links || []).filter(l => /^https?:\/\//i.test(l.url || ""));
-    return ls.length ? `<dt>Press</dt><dd class="press">${ls.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || l.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0])} ↗</a>`).join("")}</dd>` : "";
+    return ls.length ? `<dt>${esc(p.linksTitle || "Press")}</dt><dd class="press">${ls.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label || l.url.replace(/^https?:\/\/(www\.)?/, "").split("/")[0])} ↗</a>`).join("")}</dd>` : "";
   }
   (function strip() {                                      // pink announcement bar under the nav (edit page → 프로필 → 띠배너)
     const s = ME.strip; if (!s || !s.on || !s.text) return;
@@ -111,7 +112,7 @@
         <p class="label">${esc(p.sub)}</p>
         <h1>${esc(p.title)}</h1>
         <div class="sheet-top">
-          <p class="desc">${esc(p.desc)}</p>
+          <p class="desc">${linkify(esc(p.desc))}</p>
           <dl class="kv"><dt>Date</dt><dd>${esc(p.date)}</dd><dt>Field</dt><dd class="chips">${p.cats.map(c => `<span class="chip">${esc(c)}</span>`).join("")}</dd>${p.client ? `<dt>Client</dt><dd>${esc(p.client)}</dd>` : ""}${p.team ? `<dt>Team</dt><dd>${esc(p.team)}</dd>` : ""}${p.role ? `<dt>Role</dt><dd>${esc(p.role)}</dd>` : ""}${p.tools ? `<dt>Tools</dt><dd>${esc(p.tools)}</dd>` : ""}${press(p)}</dl>
         </div>
         ${p.fan && (p.fan.cards || []).length ? `<div class="fan-wrap${p.fan.stage ? " staged" : ""}${(p.fan.backs || []).length ? " flips" : ""}">${p.fan.stage ? `<div class="marq" aria-hidden="true"><div class="marq-in">${(p.fan.stage.letters || []).map(([src, x, y, w, sx], k) => `<span class="ml" style="--k:${k};--x:${x};--y:${y};--lw:${w};--sx:${sx * 100}%"><img src="${esc(src)}" alt="" draggable="false"></span>`).join("")}</div></div>` : ""}<button class="fan" aria-expanded="false" aria-label="카드 펼치기">${p.fan.stage ? `<i class="spot"><i class="b2"></i><i class="b1"></i><i class="b3"></i></i>` : ""}${(p.fan.mice || []).map((m, k) => `<img class="fm fm${k}" src="${esc(m)}" alt="" draggable="false">`).join("")}${p.fan.cards.map((c, i) => `<span class="fc" style="--i:${i};--n:${p.fan.cards.length}"><img src="${esc(c)}" alt="" draggable="false">${(p.fan.backs || [])[i] ? `<span class="fb"><span class="fb-in"><b>${esc(p.fan.backs[i][0])}</b><span>${esc(p.fan.backs[i][1])}</span></span></span>` : ""}</span>`).join("")}${p.fan.hand ? `<img class="fh" src="${esc(p.fan.hand)}" alt="" draggable="false">` : ""}</button><p class="fan-hint">카드를 눌러 펼쳐 보세요</p></div>` : ""}
@@ -125,7 +126,7 @@
         ${p.planNotes ? `<section class="story plan"><div class="sec-head"><h2>${esc(p.planTitle || "Planning")}</h2>${p.planLabel ? `<span class="num">${esc(p.planLabel)}</span>` : ""}</div>
           <dl class="kv">${p.planNotes.split(/\n+/).map(l => l.split("|")).filter(x => x.length > 1).map(x => `<dt>${esc(x[0].trim())}</dt><dd>${esc(x.slice(1).join("|").trim())}</dd>`).join("")}</dl></section>` : ""}
         ${(p.reels || []).length ? `<div class="sec-head reels-head"><h2>Reels</h2><span class="num">${p.reels.length} clips</span></div><div class="reels" id="reels"></div>` : ""}
-        <div class="gal${p.narrow ? " narrow" : ""}" id="gal"></div>
+        <div class="gal${p.narrow ? " narrow" : ""}${p.stack ? " stack" : ""}" id="gal"></div>
         ${(p.pairImages || []).length ? `<div class="pair">${p.pairImages.map(s => `<figure><img src="${esc(s)}" alt="" loading="lazy" draggable="false"></figure>`).join("")}</div>` : ""}
         ${p.process ? `<section class="proc"><div class="sec-head"><h2>Workflow</h2><span class="num">${p.process.length} steps</span></div><ol>${p.process.map((s, k) => `<li><span class="n">${String(k + 1).padStart(2, "0")}</span><div><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.prompt ? `<div class="prompt"><span>Prompt</span>${esc(s.prompt)}</div>` : ""}${s.img ? `<img loading="lazy" src="${esc(s.img)}" alt="${esc(s.t)}" onerror="this.remove()">` : ""}${(s.imgs || []).length ? `<div class="thumbs">${s.imgs.map(u => `<img loading="lazy" draggable="false" src="${esc(u)}" alt="${esc(s.t)}" onerror="this.remove()">`).join("")}</div>` : ""}</div></li>`).join("")}</ol></section>` : ""}
         <div class="next"><span>Next project</span><a href="#/work/${nx.slug}">${esc(nx.title)} →</a></div>
@@ -186,8 +187,8 @@
     (p.images || []).forEach((src, k) => {
       const sm = (p.smallImages || []).includes(src);
       const f = el("figure", p.tallImages ? "tall" : p.compact ? "tile" : sm ? "sm" : "");
-      const im = new Image(); im.alt = `${p.title} — image ${k + 1}`; im.draggable = false; im.onerror = () => f.remove();
-      im.onload = () => { if (p.tallImages) return; if (im.naturalHeight > im.naturalWidth * 2.5) { f.classList.remove("tile"); f.classList.add("long"); } else if (!p.compact && !sm && im.naturalWidth > im.naturalHeight * 1.15) f.classList.add("wide"); };   // landscape fills the row, portrait sits two-up
+      const im = new Image(); im.alt = `${p.title} — image ${k + 1}`; im.draggable = false; if (p.stack && k > 1) im.loading = "lazy"; im.onerror = () => f.remove();
+      im.onload = () => { if (p.tallImages || p.stack) return; if (im.naturalHeight > im.naturalWidth * 2.5) { f.classList.remove("tile"); f.classList.add("long"); } else if (!p.compact && !sm && im.naturalWidth > im.naturalHeight * 1.15) f.classList.add("wide"); };   // landscape fills the row, portrait sits two-up
       im.src = src;
       if (p.compact || sm) f.onclick = () => { if (!f.classList.contains("tile") && !sm) return; const z = el("div", "zoom"), zi = new Image(); zi.src = src; zi.draggable = false; z.append(zi); z.onclick = () => z.remove(); s.append(z); };
       f.append(im);

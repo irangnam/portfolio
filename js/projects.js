@@ -183,6 +183,67 @@ window.PROJECTS = [
     "planTitle": "Concept notes"
   },
   {
+    "slug": "oogong",
+    "title": "오늘공구",
+    "sub": "1인 가구를 위한 동네 소량 공동구매 서비스",
+    "date": "2026.03-2026.12",
+    "cats": [
+      "UX · UI"
+    ],
+    "client": "국민대학교 AI디자인스튜디오 수업 과제",
+    "team": "조유빈, 남이랑",
+    "role": "리서치(공동), UI 디자인",
+    "tools": "Figma, Photoshop, Illustrator, Claude Code, Cursor, Higgsfield",
+    "desc": "싸게 사려고 많이 샀다가 반은 버리게 되는 1인 가구를 위한 동네 소량 공동구매 서비스입니다. 1인 가구 인터뷰와 10명 대상 사용성 테스트를 거쳐 공구 참여 흐름을 다시 설계했습니다.\n기획, 디자인, 개발, 배포까지 2인 팀으로 진행했고, 생성형 AI를 활용해 직접 웹앱으로 구현해 배포했습니다. 현재 정릉동 일대 지역을 중심으로 서비스하고 있습니다.\n웹앱은 oogong.vercel.app 에서 볼 수 있습니다.",
+    "cover": "assets/projects/oogong/cover.jpg",
+    "banner": "assets/projects/oogong/banner.jpg",
+    "stack": true,
+    "linksTitle": "Link",
+    "links": [
+      {
+        "label": "오늘공구 웹앱",
+        "url": "https://oogong.vercel.app"
+      }
+    ],
+    "images": [
+      "assets/projects/oogong/01.webp",
+      "assets/projects/oogong/02.webp",
+      "assets/projects/oogong/03.webp",
+      "assets/projects/oogong/04.webp",
+      "assets/projects/oogong/05.webp",
+      "assets/projects/oogong/06.webp",
+      "assets/projects/oogong/07.webp",
+      "assets/projects/oogong/08.webp",
+      "assets/projects/oogong/09.webp",
+      "assets/projects/oogong/10.webp",
+      "assets/projects/oogong/11.webp",
+      "assets/projects/oogong/12.webp",
+      "assets/projects/oogong/13.webp",
+      "assets/projects/oogong/14.webp",
+      "assets/projects/oogong/15.webp",
+      "assets/projects/oogong/16.webp",
+      "assets/projects/oogong/17.webp",
+      "assets/projects/oogong/18.webp",
+      "assets/projects/oogong/19.webp",
+      "assets/projects/oogong/20.webp",
+      "assets/projects/oogong/21.webp",
+      "assets/projects/oogong/22.webp",
+      "assets/projects/oogong/23.webp",
+      "assets/projects/oogong/24.webp",
+      "assets/projects/oogong/25.webp",
+      "assets/projects/oogong/26.webp",
+      "assets/projects/oogong/27.webp",
+      "assets/projects/oogong/28.webp",
+      "assets/projects/oogong/29.webp",
+      "assets/projects/oogong/30.webp",
+      "assets/projects/oogong/31.webp",
+      "assets/projects/oogong/32.webp",
+      "assets/projects/oogong/33.webp",
+      "assets/projects/oogong/34.webp",
+      "assets/projects/oogong/35-2.webp"
+    ]
+  },
+  {
     "slug": "tastory",
     "title": "TASTORY",
     "sub": "KMU–SIT gPBL, 주제 ‘불편함의 가치’",
