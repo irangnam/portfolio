@@ -340,7 +340,7 @@ video::-webkit-media-controls{display:none!important}
 @keyframes mshadow{0%,11%{filter:drop-shadow(calc(var(--w)*.045) calc(var(--w)*.07) calc(var(--w)*.035) rgba(0,0,0,.8))}5%,19%,100%{filter:drop-shadow(calc(var(--w)*.085) calc(var(--w)*.14) calc(var(--w)*.05) rgba(0,0,0,.95)) drop-shadow(0 0 calc(var(--w)*.06) rgba(255,232,196,.12))}}
 @media (prefers-reduced-motion:reduce){.staged.play .ml img{animation:none}.fan .fc img,.fan .fb{transition:none}}
 /* a case study exported as one continuous sheet: frames stack edge to edge in a single column */
-.gal.stack{display:block;max-width:1100px;margin-inline:auto;border-radius:var(--r);overflow:hidden;background:var(--raise)}
+.gal.stack{display:block;max-width:880px;margin-inline:auto;border-radius:var(--r);overflow:hidden;background:var(--raise)}
 .gal.stack figure,.gal.stack figure.wide,.gal.stack figure.long{display:block;width:100%;margin:0;border-radius:0;background:none}
 .gal.stack figure+figure{margin-top:-1px}
 .gal.stack img{display:block;width:100%;height:auto}
