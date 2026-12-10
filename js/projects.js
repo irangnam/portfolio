@@ -195,7 +195,7 @@ window.PROJECTS = [
     "role": "리서치(공동), UI 디자인",
     "tools": "Figma, Photoshop, Illustrator, Claude Code, Cursor, Higgsfield",
     "desc": "싸게 사려고 많이 샀다가 반은 버리게 되는 1인 가구를 위한 동네 소량 공동구매 서비스입니다. 1인 가구 인터뷰와 10명 대상 사용성 테스트를 거쳐 공구 참여 흐름을 다시 설계했습니다.\n기획, 디자인, 개발, 배포까지 2인 팀으로 진행했고, 생성형 AI를 활용해 직접 웹앱으로 구현해 배포했습니다. 현재 정릉동 일대 지역을 중심으로 서비스하고 있습니다.\n웹앱은 oogong.vercel.app 에서 볼 수 있습니다.",
-    "cover": "assets/projects/oogong/cover.jpg",
+    "cover": "assets/projects/oogong/cover-2.jpg",
     "banner": "assets/projects/oogong/banner.jpg",
     "stack": true,
     "linksTitle": "Link",
