@@ -187,7 +187,7 @@
     (p.images || []).forEach((src, k) => {
       const sm = (p.smallImages || []).includes(src);
       const f = el("figure", p.tallImages ? "tall" : p.compact ? "tile" : sm ? "sm" : "");
-      const im = new Image(); im.alt = `${p.title} — image ${k + 1}`; im.draggable = false; if (p.stack && k > 1) im.loading = "lazy"; im.onerror = () => f.remove();
+      const im = new Image(); im.alt = `${p.title} — image ${k + 1}`; im.draggable = false; im.onerror = () => f.remove();
       im.onload = () => { if (p.tallImages || p.stack) return; if (im.naturalHeight > im.naturalWidth * 2.5) { f.classList.remove("tile"); f.classList.add("long"); } else if (!p.compact && !sm && im.naturalWidth > im.naturalHeight * 1.15) f.classList.add("wide"); };   // landscape fills the row, portrait sits two-up
       im.src = src;
       if (p.compact || sm) f.onclick = () => { if (!f.classList.contains("tile") && !sm) return; const z = el("div", "zoom"), zi = new Image(); zi.src = src; zi.draggable = false; z.append(zi); z.onclick = () => z.remove(); s.append(z); };
