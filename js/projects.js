@@ -184,7 +184,7 @@ window.PROJECTS = [
   },
   {
     "slug": "oogong",
-    "title": "오늘공구",
+    "title": "오늘공구: 오공",
     "sub": "1인 가구를 위한 동네 소량 공동구매 서비스",
     "date": "2026.03-2026.12",
     "cats": [
